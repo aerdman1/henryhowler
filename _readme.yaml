@@ -1,0 +1,17 @@
+navigation:
+  - kind: guide
+    directory: docs
+    name: Articles
+  - kind: recipes
+    directory: recipes
+    name: Recipes
+    hidden: true
+  - kind: reference
+    directory: reference
+    name: API Reference
+    hidden: true
+  - kind: changelog
+    name: Recent Articles
+    hidden: true
+  - kind: discuss
+    name: Discussions
