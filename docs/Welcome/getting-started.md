@@ -18,6 +18,10 @@ In the left side menu bar,
 
 ## Recent Articles
 
+<br />
+
+FLAMING ARROW:   WWII as seen from a B-17  by  Edwin Maurice Braswell
+
 ***
 
 [David's Family at McHugh Creek Alaska](https://family.henryhowler.com/docs/davids-family-at-mchugh-creek-alaska)
