@@ -8,4 +8,4 @@ hidden: false
 metadata:
   robots: index
 ---
-[test](https://tile.loc.gov/storage-services/service/vhp/0064/006490/pd0001.pdf)
+[Flaming Arrow B-17](https://tile.loc.gov/storage-services/service/vhp/0064/006490/pd0001.pdf)
