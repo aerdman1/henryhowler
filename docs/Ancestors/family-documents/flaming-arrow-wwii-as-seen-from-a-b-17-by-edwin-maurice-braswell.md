@@ -8,6 +8,8 @@ hidden: false
 metadata:
   robots: index
 ---
+<Anchor target="_blank" href="https://tile.loc.gov/storage-services/service/vhp/0064/006490/pd0001.pdf">Flaming Arrow B-17</Anchor>
+
 # Here is a summary of the key references to Fred Henry in the document:
 
 Crew Role & Background
