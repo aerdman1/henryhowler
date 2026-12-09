@@ -20,7 +20,7 @@ In the left side menu bar,
 
 <br />
 
-FLAMING ARROW:   WWII as seen from a B-17  by  Edwin Maurice Braswell
+[FLAMING ARROW:   WWII as seen from a B-17  by  Edwin Maurice Braswell](https://family.henryhowler.com/docs/flaming-arrow-wwii-as-seen-from-a-b-17-by-edwin-maurice-braswell)
 
 ***
 
