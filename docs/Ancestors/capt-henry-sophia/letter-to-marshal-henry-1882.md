@@ -1,7 +1,6 @@
 ---
 title: 'Historical Document: "CE Henry, You Illegitimate Bastard"'
 excerpt: Friend of Charles Julius Guiteau writes Marshal Henry to insult him
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

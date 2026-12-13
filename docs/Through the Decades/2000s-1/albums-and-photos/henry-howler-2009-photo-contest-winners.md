@@ -1,7 +1,6 @@
 ---
 title: 'Album: Photo Contest Winners 2009'
 excerpt: Henry Howler 2009 Photo Contest Winners
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

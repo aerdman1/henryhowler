@@ -1,7 +1,6 @@
 ---
 title: 'Article: Frederick Henry in the Bench & Bar'
 excerpt: Frederick Henry in the Bench & Bar
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

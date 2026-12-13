@@ -3,7 +3,6 @@ title: 'Photos: Dodie and Erin 2008'
 excerpt: >-
   Dodie and Erin RUN the Cleveland Marathon (technically, Dodie ran the
   Cleveland Half Marathon)
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

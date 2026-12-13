@@ -1,7 +1,6 @@
 ---
 title: 'Album: Shed Build 80s'
 excerpt: Shed Clean-Up Day 10-19-2008
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

@@ -1,6 +1,5 @@
 ---
 title: 'Album: Vintage John Henrys 50s 60s'
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

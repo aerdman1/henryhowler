@@ -1,7 +1,6 @@
 ---
 title: 'Poem: Chuck Henry’s Written Dec. 8, 1931'
 excerpt: Written Dec. 8, 1931
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

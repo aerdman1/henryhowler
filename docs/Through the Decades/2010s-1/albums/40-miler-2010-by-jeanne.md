@@ -3,7 +3,6 @@ title: 'Album: 40 Miler-2010 by Jeanne'
 excerpt: >-
   Each year the Cleveland Hiking Club does a 40 Mile Hike. Photos Mom's 2010
   hike.
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

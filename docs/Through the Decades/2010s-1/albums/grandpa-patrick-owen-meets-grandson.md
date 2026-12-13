@@ -1,7 +1,6 @@
 ---
 title: 'Album: Welcome Owen'
 excerpt: Grandpa Patrick Owen Meets Grandson!
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

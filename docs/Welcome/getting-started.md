@@ -32,15 +32,15 @@ In the left side menu bar,
 
 ***
 
-[May, 2022 Chagrin Valley Times article: Jim Henry gave a presentation about his family and their local roots to the Bainbridge Historical Society.](https://family.henryhowler.com/update/docs/great-great-grandson-of-colorful-civil-war-character-offers-family-history)
+[May, 2022 Chagrin Valley Times article: Jim Henry gave a presentation about his family and their local roots to the Bainbridge Historical Society.](https://family.henryhowler.com/docs/great-great-grandson-of-colorful-civil-war-character-offers-family-history)
 
 ***
 
-[Video: Easter at the Shed](https://family.henryhowler.com/update/docs/video-easter-at-the-shed)
+[Video: Easter at the Shed](https://family.henryhowler.com/docs/video-easter-at-the-shed)
 
 ***
 
-[Video: The Herd Goes to Dollywood](https://family.henryhowler.com/update/docs/video-the-herd-goes-to-dollywood)
+[Video: The Herd Goes to Dollywood](https://family.henryhowler.com/docs/video-the-herd-goes-to-dollywood)
 
 ***
 
@@ -52,7 +52,7 @@ In the left side menu bar,
 
 ***
 
-<Anchor target="_blank" href="https://family.henryhowler.com/update/docs/gene-henry-memorial-service-part-1">Gene Henry Memorial Service Part 1</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/update/docs/gene-henry-memorial-service-part-2">part 2</Anchor>........    <Anchor target="_blank" href="https://family.henryhowler.com/update/docs/gene-henry-memorial-service-part-3">&#x20;Part 3</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/update/docs/gene-henry-memorial-service-part-4">Part 4</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/update/docs/gene-henry-memorial-part-5">Part 5</Anchor>
+<Anchor target="_blank" href="https://family.henryhowler.com/docs/gene-henry-memorial-service-part-1">Gene Henry Memorial Service Part 1</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/docs/gene-henry-memorial-service-part-2">part 2</Anchor>........    <Anchor target="_blank" href="https://family.henryhowler.com/docs/gene-henry-memorial-service-part-3">&#x20;Part 3</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/docs/gene-henry-memorial-service-part-4">Part 4</Anchor> ........    <Anchor target="_blank" href="https://family.henryhowler.com/docs/gene-henry-memorial-part-5">Part 5</Anchor>
 
 ***
 
@@ -68,7 +68,7 @@ In the left side menu bar,
 
 ***
 
-<Anchor target="_blank" href="https://family.henryhowler.com/update/docs/uncle-edward-born-august-7-1841">Uncle Edward - United States Express Guard - Tale of betrayal against a brother</Anchor>
+<Anchor target="_blank" href="https://family.henryhowler.com/docs/uncle-edward-born-august-7-1841">Uncle Edward - United States Express Guard - Tale of betrayal against a brother</Anchor>
 
 ***
 
@@ -76,11 +76,11 @@ In the left side menu bar,
 
 ***
 
-<Anchor target="_blank" href="https://family.henryhowler.com/update/docs/hawley-family-history">Jehiel Hawley - Founding father of Arlington, Vermont and British loyalist to the death.&#x20;</Anchor>
+<Anchor target="_blank" href="https://family.henryhowler.com/docs/hawley-family-history">Jehiel Hawley - Founding father of Arlington, Vermont and British loyalist to the death.&#x20;</Anchor>
 
 ***
 
-[Lewis Hatch, Revolutionary War Soldier and 3rd Great Grandfather to Blanche](https://family.henryhowler.com/update/docs/lewis-hatch)
+[Lewis Hatch, Revolutionary War Soldier and 3rd Great Grandfather to Blanche](https://family.henryhowler.com/docs/lewis-hatch)
 
 <br />
 

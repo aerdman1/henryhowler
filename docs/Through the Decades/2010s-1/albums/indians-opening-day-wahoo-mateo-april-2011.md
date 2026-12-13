@@ -1,7 +1,6 @@
 ---
 title: 'Photo: Wahoo Mateo! – April 2011'
 excerpt: Mateo at Indians opening day with drummer John Adams
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

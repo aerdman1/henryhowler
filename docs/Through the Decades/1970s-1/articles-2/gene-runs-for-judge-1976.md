@@ -1,7 +1,6 @@
 ---
 title: 'Article: Gene Runs for Judge – 1976'
 excerpt: February 3, 2017 by Linda Henry
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

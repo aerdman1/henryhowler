@@ -1,7 +1,6 @@
 ---
 title: 'Album: Kim’s Honduras Experience 2'
 excerpt: Update Kim’s Honduras Experience – July 11 – 13, 2010
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

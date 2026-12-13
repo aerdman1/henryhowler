@@ -1,7 +1,6 @@
 ---
 title: 'Album & Article: Vet Memorial Dedication'
 excerpt: Geauga County Veterans Memorial Dedication Ceremony 11-08-09
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

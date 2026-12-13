@@ -3,7 +3,6 @@ title: 'Letter: Edward to John on Simon''s Death'
 excerpt: >-
   Edward Everett Henry writes John Henry about the death of their brother, Simon
   Henry - Transcription Below
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

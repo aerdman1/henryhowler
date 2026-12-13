@@ -3,7 +3,6 @@ title: 'Articles: Our Old HH Blog - 2007'
 excerpt: >-
   Before there was Facebook, the Gene Henry's had a family blog to keep in
   contact with each other.
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

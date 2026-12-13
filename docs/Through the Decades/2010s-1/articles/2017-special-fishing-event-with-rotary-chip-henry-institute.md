@@ -1,7 +1,6 @@
 ---
 title: 'Article: Special Fishing Event'
 excerpt: 2017  Rotary & Chip Henry Institute
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---

@@ -1,7 +1,6 @@
 ---
 title: 'Album: Gathering at the Shed'
 excerpt: Fall Gathering at the Shed – September 20, 2009
-date: '2025-01-01T00:00:00.000Z'
 deprecated: false
 hidden: false
 ---
