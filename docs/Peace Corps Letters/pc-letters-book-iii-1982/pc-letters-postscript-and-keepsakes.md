@@ -56,11 +56,11 @@ We were also interviewed on WCPN, the NPR radio station, about our Peace Corps e
 
 <Image align="center" border={false} alt="Our group had a wonderful reunion in 2022 at Frank Weyer's house in Massachusetts. We honored our members that are Gone but Not Forgotten:" caption="Our group had a wonderful reunion in 2022 at Frank Weyer's house in Massachusetts. We honored our members that are Gone but Not Forgotten:" src="https://files.readme.io/d3ade5c0ce925a0897ff3de1a00c9cc558d32cf0b96535b1c45f54f59cce279d-pcl-b3-p165-1.jpg" />
 
-Delton Allen<br />
-Becky Shaner Palasits Chip Henry<br />
-Jennette Samter Patrick Hawe<br />
-Lee Jinks, APCD Carole Kimball<br />
-Tom LeSuer, PC Trainer
+**Delton Allen**<br />
+**Becky Shaner Palasits Chip Henry**<br />
+**Jennette Samter Patrick Hawe**<br />
+**Lee Jinks, APCD Carole Kimball**<br />
+**Tom LeSuer, PC Trainer**
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/15e4d1564ff02313ac1fdd657c8239a7d856d672ac650e9362ea9cc78f552239-pcl-b3-p168-1.jpg" />
 
