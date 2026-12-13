@@ -2,7 +2,7 @@
 title: 'July 1980'
 excerpt: 'Book I · 7 letters from July 1980'
 deprecated: false
-hidden: true
+hidden: false
 next:
   description: 'Keep reading'
   pages:
@@ -24,9 +24,7 @@ So far, everything is going really well for me here. I have my first test tomorr
 
 Starting Saturday at 10:00 we go to live with a local black farm family for a week. We’re there with our family all Saturday and Sunday, then on Monday back here to Penn Center for our work day then hitchhike back to our family for dinner and the night. All day Wednesday we’ll work with them. I think I’m really looking forward to it. Tomorrow afternoon I think the staff is going to take us to the beach for the 4th. I hope so! Today I hurt my back again. Just like before I left, remember? Well, I tell you, it’s not much fun to dig and plant when you can hardly bend over. But there’s an older lady here, Jeannette, who’s helping me work with it. Also, my hip hurts and I just started my period, so I’ve been a little miserable. The temperature is usually around 100 degrees with 95% humidity, the mosquitoes are in clouds and I have to share the bathroom with 10 guys – I think I’m constipated!
 
-So how could I be having fun? Well, sometimes I’m not sure I am but on the whole, I’m very happy and satisfied. I’m learning so much and have really gotten involved with people on a really caring basis. Sometimes we all just sit around till midnight just talking and laughing. And we all
-
-have the same basic problems so we understand one another. I told Jay that the only things I felt I lack are clean socks and spare time. Really I’m very peacefully happy. There is no place I’d rather be – it’s exciting just all the time. I’ve worked to the limit and beyond. I’ve taken care of some difficulties maturely and responsibly, so I know I’m getting a lot out of this.
+So how could I be having fun? Well, sometimes I’m not sure I am but on the whole, I’m very happy and satisfied. I’m learning so much and have really gotten involved with people on a really caring basis. Sometimes we all just sit around till midnight just talking and laughing. And we all have the same basic problems so we understand one another. I told Jay that the only things I felt I lack are clean socks and spare time. Really I’m very peacefully happy. There is no place I’d rather be – it’s exciting just all the time. I’ve worked to the limit and beyond. I’ve taken care of some difficulties maturely and responsibly, so I know I’m getting a lot out of this.
 
 I do miss you guys and wonder what’s going on at home. But I don’t dwell on it. I just don’t have time.
 
@@ -67,7 +65,7 @@ You might not even recognize me, Mom, my hair is usually in barrettes up on the 
 
 These people can tomatoes in a tub over a fire outside and keep watermelons under the bed to keep them cool. Most don’t have jobs but all are basically happy and healthy. It’s kind of hard to distinguish which kids go where. Lillie has a six-year-old son that lives with her mother about 5 miles down the road. Dorian is Robert Lee’s nephew but he’s over here or at his grandmother’s most of the time. It’s kind of hard to figure out but it doesn’t seem to matter to anyone else. Lillie had 14 brothers and sisters, five died when young. Lillie is 28 years old and Robbie Lee is about 30 or 35 years old. I’m going to try to get some pictures of them today so you can see.
 
-Well, it’s Monday the 14th of July. Sorry I didn’t get this mailed sooner. Just no time. Today we
+Well, it’s Monday the 14th of July. Sorry I didn’t get this mailed sooner. Just no time. Today we each did a demonstration on something. I demonstrated how and why you want to make a compost pile.
 
 <Image align="center" border={false} alt="Trainees hanging out on the porch of Benezet House. (Metzler)" caption="Trainees hanging out on the porch of Benezet House. (Metzler)" src="https://files.readme.io/4f8f32691276d427a32008ccbf27d639ffd266954841f3319c1eab69deb2a2c6-pcl-b1-p010-1.jpg" />
 
@@ -76,8 +74,6 @@ Well, it’s Monday the 14th of July. Sorry I didn’t get this mailed sooner. J
 <Image align="center" border={false} alt="Dorian and me attempting a “selfie”." caption="Dorian and me attempting a “selfie”." src="https://files.readme.io/ef2c31e134b7fe909b3b9e31931ed2622d19bd1688c480e7697fa381b7b3d1ab-pcl-b1-p010-3.jpg" />
 
 <Image align="center" border={false} alt="Dorian with the watermelons we picked that morning on their farm." caption="Dorian with the watermelons we picked that morning on their farm." src="https://files.readme.io/34f572b276ff0429e4f20dec4f24ccf9ccac3f701e54d39b12b74efb96778544-pcl-b1-p010-4.jpg" />
-
-each did a demonstration on something. I demonstrated how and why you want to make a compost pile.
 
 Yesterday I spent at the beach mostly. It’s really nice over there. Last night was really nice, just relaxing and talking and laughing with everyone. I laughed so much my sides ache this morning.
 
@@ -143,15 +139,13 @@ So far, (I have only been here one day) the Basotho people have been friendly. T
 
 Out here in the countryside, they are really living in rondavels and burning cow dung to keep warm, yet half of them look like they’re dressed to go to the disco.
 
-Our training staff seem very good and competent. Five or six of them are Basotho and are really
+Our training staff seem very good and competent. Five or six of them are Basotho and are really nice. Walter is driving us pretty hard (we think) as we all have a good case of jet lag. Training here is going to make Frogmore look like a picnic. I really do like it here. There’s something real homey and familiar about the country and the cold. I’m not at all put off by anything I’ve seen so far but I’m real tired so maybe I haven’t really looked!
 
 <Image align="center" border={false} alt="Frogmore, South Carolina - Lesotho Agriculture Training Group Front row: Jim “Sparky” Sparks, Franceen Weisert, Patrick Hawe, Mimi Hertz. Back row: Brad Gamble, Jennette Samter, Carole Kimble, Mary Sparks, Marylou Moore, Cherry Brieser, Linda Blommer, Delton Allen, Rebecca Homans, Michael Metzler. (Metzler)" caption="Frogmore, South Carolina - Lesotho Agriculture Training Group Front row: Jim “Sparky” Sparks, Franceen Weisert, Patrick Hawe, Mimi Hertz. Back row: Brad Gamble, Jennette Samter, Carole Kimble, Mary Sparks, Marylou Moore, Cherry Brieser, Linda Blommer, Delton Allen, Rebecca Homans, Michael Metzler. (Metzler)" src="https://files.readme.io/e6947d13dda3bfb7240544a61fd5e2844f73ed161af1cf2cb310a6f885a992f5-pcl-b1-p014-1.jpg" />
 
 <Image align="center" border={false} alt="Waiting to board our TWA jet at JFK airport in New York on July 26, 1980 (Gamble)" caption="Waiting to board our TWA jet at JFK airport in New York on July 26, 1980 (Gamble)" src="https://files.readme.io/c759780a11e27e4dee2529b1977ed25310f93432066c2bd2f17e900bdb97e8df-pcl-b1-p014-2.jpg" />
 
 <Image align="center" border={false} alt="Michael and me enjoying the benefits of flying first class across the Atlantic. (Metzler)" caption="Michael and me enjoying the benefits of flying first class across the Atlantic. (Metzler)" src="https://files.readme.io/a9044dcb85a2a58ec62d9d7fe5a5c83e6fc6f8f6a2cfbe972dbc980efc77cecb-pcl-b1-p014-3.jpg" />
-
-nice. Walter is driving us pretty hard (we think) as we all have a good case of jet lag. Training here is going to make Frogmore look like a picnic. I really do like it here. There’s something real homey and familiar about the country and the cold. I’m not at all put off by anything I’ve seen so far but I’m real tired so maybe I haven’t really looked!
 
 Well, off to the first good night's sleep I’ve had in weeks. I’m going to try and mail this first thing in the morning. I love and miss you and hope things are working out well. Please write and keep me informed. Did you have a good time up in the hills? What do you think of this aerogram? I think they are really pretty. Thanks for those skirts almost none of the women wear pants here.<br />
 Love, Linda

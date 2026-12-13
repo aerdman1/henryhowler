@@ -2,7 +2,7 @@
 title: 'Book I · 1980'
 excerpt: 'July to December 1980'
 deprecated: false
-hidden: true
+hidden: false
 next:
   description: 'Start reading'
   pages:
