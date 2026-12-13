@@ -38,7 +38,7 @@ Joel and Sherry came over to my house to take a bath. Because now I have a hot w
 
 So I figured that was the end of that. Then, while I was in Maseru one day, I had given Ruth the keys to my house and told her if anybody comes to fix the hot water heater, she should let them in. Lo and behold a guy did come, and he fixed it! It’s like a miracle; I have hot water. I can count the number of baths on one hand since I’ve been here. When I’ve been in Durban, or in the Hilton during training. Other than that, I haven’t had a bath. I filled up the bathtub and laid in there all morning. It was so wonderful. Joel and Sherry found out and came over for baths. I’m going to be very popular now as I will tell anybody that wants a bath to come.
 
-I know I’ve written you some pretty depressing letters over the last few months. But basically, I’m doing OK. June and July were really bad months. With a lot of troubles. And I was really unhappy. I didn’t want to come home, but I didn’t know what to do with myself. I just had to work through it and I feel like I’m getting my optimism back. Partly because the farm is doing better and we are climbing out of debt a little bit. I know it’s not going to last very long because when we don’t have
+I know I’ve written you some pretty depressing letters over the last few months. But basically, I’m doing OK. June and July were really bad months. With a lot of troubles. And I was really unhappy. I didn’t want to come home, but I didn’t know what to do with myself. I just had to work through it and I feel like I’m getting my optimism back. Partly because the farm is doing better and we are climbing out of debt a little bit. I know it’s not going to last very long because when we don’t have chickens to sell, we don’t make money. We haven’t been able to get baby chicks every week lately so we will have some weeks without any chicken to sell.
 
 <Image align="center" border={false} alt="Donga is the word for gully in Lesotho. Unfortunately, due to overgrazing, donga's are everywhere. Soil erosion is a major problem and it is commonly said that soil is Lesotho's largest export to South Africa. (Gamble)" caption="Donga is the word for gully in Lesotho. Unfortunately, due to overgrazing, donga's are everywhere. Soil erosion is a major problem and it is commonly said that soil is Lesotho's largest export to South Africa. (Gamble)" src="https://files.readme.io/64d8760bf2cfb83820a11d13e2144ee09b78b29c35f0ef997e37601349ef0460-pcl-b2-p134-1.jpg" />
 
@@ -46,11 +46,7 @@ I know I’ve written you some pretty depressing letters over the last few month
 
 <Image align="center" border={false} alt="Snow sticking to the mountainside above Matsieng Village." caption="Snow sticking to the mountainside above Matsieng Village." src="https://files.readme.io/0f3c36da109bbe7eb0b6b1139eea1e6df0bcae3bf4aecb9a4c14e215ffeefe5f-pcl-b2-p134-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/fcc0629e0885f67c3b1f9be8876f3c1f096d13c2e58db6a434a3451f3894b230-pcl-b2-p134-4.jpg" />
-
-Looking toward the fog shrouded hillside village of Matsieng from Joel and Sherry's house. (Hellenkamp)
-
-chickens to sell, we don’t make money. We haven’t been able to get baby chicks every week lately so we will have some weeks without any chicken to sell.
+<Image align="center" border={false} alt="Looking toward the fog shrouded hillside village of Matsieng from Joel and Sherry's house. (Hellenkamp)" caption="Looking toward the fog shrouded hillside village of Matsieng from Joel and Sherry's house. (Hellenkamp)" src="https://files.readme.io/fcc0629e0885f67c3b1f9be8876f3c1f096d13c2e58db6a434a3451f3894b230-pcl-b2-p134-4.jpg" />
 
 The poultry office was not able to get chickens for about a month for reasons I don't understand. I know there will be a real dry couple of months coming without very much income coming in. So that will be tough going. When we don’t have enough money and we’re in debt, my boss is upset and he upsets me. He’s not a real supportive person. If he’s upset, he lets me know, and I’m not used to people getting upset with me like that. I know it’s not good, but he makes me feel even worse.
 
@@ -73,8 +69,6 @@ This new nurse we have is a German lady, Ingrid, and she’s really meticulous. 
 One thing that was fun this week is that the secretaries in my office in Maseru were all hyped up because of the wedding of Prince Charles and Diana. One of the secretaries has a TV so we all went over to her house to watch the wedding. The reception was really bad, but we could see it on a South African station. A lot of it was blanked out because the music was banned in South Africa. They were not allowed to broadcast it because of political reasons so all of the music was cut out.
 
 In fact, Queen Mamohato and Ntate Phafane were there. And some of our king’s secretaries went to England for the wedding. There are a lot of strong ties to England here and in South Africa.
-
-le
 
 <Image align="center" border={false} alt="“Leaving the village and my hut in the back of a pickup bound for Maseru. June, 1981” Chip" caption="“Leaving the village and my hut in the back of a pickup bound for Maseru. June, 1981” Chip" src="https://files.readme.io/2c8a89f729eb12d3b2d108c90c2c414a43f3ee25b561b10d83f0ea309c70d872-pcl-b2-p137-1.jpg" />
 

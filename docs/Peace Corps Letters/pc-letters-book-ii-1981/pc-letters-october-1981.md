@@ -39,17 +39,19 @@ Dear Folks, hello, how are things in Ohio? I’ve gotten a lot of letters from a
 
 I came down Thursday night in the back of a truck with a number of Irish. Got in late. We came across a Land Rover that had gone off the mountain road. It was at the bottom of a deep ravine and had gone off so recently that the headlights were still on. The cab was a mess; it took a while to be sure no one was in the cab or lying in the high grass as it was a dark night and we had no flashlights. The people in the accident must have been picked up by another vehicle because no one was around. Kind of an eerie experience.
 
+More Peace Corps Friends
+
 <Image align="center" border={false} alt="Mary Ellen Wilson and Michael Savino. (Hine)" caption="Mary Ellen Wilson and Michael Savino. (Hine)" src="https://files.readme.io/8cc17258ad7a8246541ecd250978c5374bd7d47c451e5e65ec5d5a2a3c31a083-pcl-b2-p159-1.jpg" />
 
-<Image align="center" border={false} alt="More Peace Corps Friends Rich Harter with girlfriend and future wife Maureen McCarthy . (Eacock)" caption="More Peace Corps Friends Rich Harter with girlfriend and future wife Maureen McCarthy . (Eacock)" src="https://files.readme.io/83c2d701fbb9a1aaff3ac3c6b2c9d0a20a68d1b916124c661fe72ce8a6ce409a-pcl-b2-p159-2.jpg" />
+<Image align="center" border={false} alt="Rich Harter with girlfriend and future wife Maureen McCarthy. (Eacock)" caption="Rich Harter with girlfriend and future wife Maureen McCarthy. (Eacock)" src="https://files.readme.io/83c2d701fbb9a1aaff3ac3c6b2c9d0a20a68d1b916124c661fe72ce8a6ce409a-pcl-b2-p159-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/3295a992862c0b4f39c078e3db2964c9d4b992f3e15fc40b6f1bf4be2a9f4dbe-pcl-b2-p159-3.jpg" />
+<Image align="center" border={false} alt="Brad Gamble and Michael Chris Eacock. Because we had 4 Michael's in our group he became just Chris. (Metzler)" caption="Brad Gamble and Michael Chris Eacock. Because we had 4 Michael's in our group he became just Chris. (Metzler)" src="https://files.readme.io/3295a992862c0b4f39c078e3db2964c9d4b992f3e15fc40b6f1bf4be2a9f4dbe-pcl-b2-p159-3.jpg" />
 
 <Image align="center" border={false} alt="Jeannette Samter. (Gamble)" caption="Jeannette Samter. (Gamble)" src="https://files.readme.io/ce1bd8235f21739b8a96218e08569871b672ada410848dbfd733303bab6b2243-pcl-b2-p159-4.jpg" />
 
 <Image align="center" border={false} alt="Michael Gill - note Thaba Telle in the background. (Gill)" caption="Michael Gill - note Thaba Telle in the background. (Gill)" src="https://files.readme.io/21d28f38cfc60fbee2cc9d1ef6ec28e327c9cb27e3dbd6493672ac45deed2cc7-pcl-b2-p159-5.jpg" />
 
-<Image align="center" border={false} alt="Brad Gamble and Michael Chris Eacock. Because we had 4 Michael's in our group he became just Chris. (Metzler) Dinner at Pat and Britt's house. (Foley-Hinnen)" caption="Brad Gamble and Michael Chris Eacock. Because we had 4 Michael's in our group he became just Chris. (Metzler) Dinner at Pat and Britt's house. (Foley-Hinnen)" src="https://files.readme.io/1c21f944dcd06cf935311714f7338ee1231156dbe5a4e4439d4d323538c9755c-pcl-b2-p159-6.jpg" />
+<Image align="center" border={false} alt="Dinner at Pat and Britt's house. (Foley-Hinnen)" caption="Dinner at Pat and Britt's house. (Foley-Hinnen)" src="https://files.readme.io/1c21f944dcd06cf935311714f7338ee1231156dbe5a4e4439d4d323538c9755c-pcl-b2-p159-6.jpg" />
 
 Friday I managed to Shanghai a Peace Corps van and bought about two months' worth of supplies which I sent up on a truck going to TT. So I’m set for a while.
 
@@ -136,7 +138,7 @@ I’ve been back and forth to town every day this week. Trying to get things rea
 
 <Image align="center" border={false} alt="Jack Healey meets with Nelson Mandela, the Prime Minister of the Republic of South Africa and Pat Darien in Houston, 1992. Jack left us in 1981 to become director of Amnesty International where he grew that organization to worldwide recognition. Photo courtesy humanrightsactioncenter.com" caption="Jack Healey meets with Nelson Mandela, the Prime Minister of the Republic of South Africa and Pat Darien in Houston, 1992. Jack left us in 1981 to become director of Amnesty International where he grew that organization to worldwide recognition. Photo courtesy humanrightsactioncenter.com" src="https://files.readme.io/0439469cd0fcbf2c5809228e4ceb5b017f398ac3b45f6fbb577be3b56e0afbb4-pcl-b2-p165-3.jpg" />
 
-Ill try and write to you over the weekend. Maybe things will calm down and I’Il take a break. Love, Linda<br />
+I’ll try and write to you over the weekend. Maybe things will calm down and I’Il take a break. Love, Linda<br />
 PS I got the package with the hairbrush today. Haven’t really had time to look at the other stuff but thanks a million!
 
 ## Linda Letter, Tuesday, October 20, 1981

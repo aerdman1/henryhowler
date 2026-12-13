@@ -71,13 +71,11 @@ Mom, don’t be bothered by the news from South Africa. I am a long way from any
 
 *Matsieng Farm, Lesotho*
 
-Dear Mom, well, again it’s been a rather quiet week which has both good and bad points. I am afraid I am starting to get restless – I’m looking forward to some kind of adventuring. Hopefully, Ill be able to go down and visit Jay during the first week of October. Two friends, Michael-Chris Eacock and Sally Vogl, who both know Jay, are planning to hitchhike down with me. Fortunately, my visa came through in record time and so I am free to go.
+Dear Mom, well, again it’s been a rather quiet week which has both good and bad points. I am afraid I am starting to get restless – I’m looking forward to some kind of adventuring. Hopefully, I’ll be able to go down and visit Jay during the first week of October. Two friends, Michael-Chris Eacock and Sally Vogl, who both know Jay, are planning to hitchhike down with me. Fortunately, my visa came through in record time and so I am free to go.
 
 <Image align="center" border={false} alt="Fern Munson, me and an American visitor friend of the Munson's. We are holding some of my baby rabbits." caption="Fern Munson, me and an American visitor friend of the Munson's. We are holding some of my baby rabbits." src="https://files.readme.io/65ea8862b92e91353d6696f4a82c641aeb891082602a2de9c8df51defa03aa5d-pcl-b2-p155-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/e3f47137d07283b0824ecb12e9b2aca7a88899bce6c2f0c9009d8200e64bc1a3-pcl-b2-p155-2.jpg" />
-
-This store was the heart of Matsieng. It was owned by Laurie and Pat Miller, a white couple. Laurie was born and raised in Matsieng. He was sweet and kind to all. He married South African Pat late in life and they had a son who was a baby when I was there. (Hellenkamp)
+<Image align="center" border={false} alt="This store was the heart of Matsieng. It was owned by Laurie and Pat Miller, a white couple. Laurie was born and raised in Matsieng. He was sweet and kind to all. He married South African Pat late in life and they had a son who was a baby when I was there. (Hellenkamp)" caption="This store was the heart of Matsieng. It was owned by Laurie and Pat Miller, a white couple. Laurie was born and raised in Matsieng. He was sweet and kind to all. He married South African Pat late in life and they had a son who was a baby when I was there. (Hellenkamp)" src="https://files.readme.io/e3f47137d07283b0824ecb12e9b2aca7a88899bce6c2f0c9009d8200e64bc1a3-pcl-b2-p155-2.jpg" />
 
 <Image align="center" border={false} alt="The interior of Miller's store. They sold basic food items plus clothing, blankets, tools and seed. (Hellenkamp)" caption="The interior of Miller's store. They sold basic food items plus clothing, blankets, tools and seed. (Hellenkamp)" src="https://files.readme.io/37148d6be8cbd4dfe202d07a530115e17f4b5fc3e5c05c39c796d4a5e0baf097-pcl-b2-p155-3.jpg" />
 

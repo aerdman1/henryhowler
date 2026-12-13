@@ -75,15 +75,21 @@ Also on Saturday, another Englishman I know came to see me who is our old Outwar
 
 Another funny thing happened last week. I got a letter from Chip Henry who is a really good friend from our group. He spoke of enjoying my company, etc., and wanting to get together. Well, I was pleasantly shocked. We’ll see what happens there.
 
-<Image align="center" border={false} alt="The Dinosaur of Lesotho: The Lesothosaurus! “Lesotho has one of the largest concentrations of dinosaur footprints in the world. The Lesothosaurus was one of the earliest ornithischians, or “birdhipped” dinosaurs.“ Brad Gamble took this photo of a dinosaur footprint ona visit to Matsieng. (Gamble)" caption="The Dinosaur of Lesotho: The Lesothosaurus! “Lesotho has one of the largest concentrations of dinosaur footprints in the world. The Lesothosaurus was one of the earliest ornithischians, or “birdhipped” dinosaurs.“ Brad Gamble took this photo of a dinosaur footprint ona visit to Matsieng. (Gamble)" src="https://files.readme.io/536bc973a147582f95417db2070f558cbf29f886346c03a9ef841aa4ac1c0dd5-pcl-b3-p037-1.jpg" />
+The Dinosaur of Lesotho: The Lesothosaurus!
+
+“Lesotho has one of the largest concentrations of dinosaur footprints in the world. The Lesothosaurus was one of the earliest ornithischians, or “birdhipped” dinosaurs.”
+
+<Image align="center" border={false} alt="Brad Gamble took this photo of a dinosaur footprint on a visit to Matsieng. (Gamble)" caption="Brad Gamble took this photo of a dinosaur footprint on a visit to Matsieng. (Gamble)" src="https://files.readme.io/536bc973a147582f95417db2070f558cbf29f886346c03a9ef841aa4ac1c0dd5-pcl-b3-p037-1.jpg" />
 
 <Image align="center" border={false} alt="The footprints are on the stones up in these trees. This is the base of the cliff above Matsieng village." caption="The footprints are on the stones up in these trees. This is the base of the cliff above Matsieng village." src="https://files.readme.io/ae244bf57cd6f307263305c1a614f7ca88076e9c7c55df6c6a8a8c288ad67ffd-pcl-b3-p037-2.jpg" />
 
-<Image align="center" border={false} alt="Matsieng has a number of fossilized dinosaur footprints on the stones behind the village and the royal palace. I would always take visitors up there to see the footprints. Chip and I found the footprints when we visited Matsieng in 2007 for our 25th wedding anniversary. I could not find any footprints there on a more recent trip. They seem to be covered with soil. It is not a tourist site but it sure could be. This is my hand and one of the footprints when we visited Matsieng in 2007." caption="Matsieng has a number of fossilized dinosaur footprints on the stones behind the village and the royal palace. I would always take visitors up there to see the footprints. Chip and I found the footprints when we visited Matsieng in 2007 for our 25th wedding anniversary. I could not find any footprints there on a more recent trip. They seem to be covered with soil. It is not a tourist site but it sure could be. This is my hand and one of the footprints when we visited Matsieng in 2007." src="https://files.readme.io/215d165181a809475ddfa81836a9795000b7d34159087cd1572a4a30aea9393c-pcl-b3-p037-3.jpg" />
+Matsieng has a number of fossilized dinosaur footprints on the stones behind the village and the royal palace. I would always take visitors up there to see the footprints. Chip and I found the footprints when we visited Matsieng in 2007 for our 25th wedding anniversary. I could not find any footprints there on a more recent trip. They seem to be covered with soil. It is not a tourist site but it sure could be.
+
+<Image align="center" border={false} alt="This is my hand and one of the footprints when we visited Matsieng in 2007." caption="This is my hand and one of the footprints when we visited Matsieng in 2007." src="https://files.readme.io/215d165181a809475ddfa81836a9795000b7d34159087cd1572a4a30aea9393c-pcl-b3-p037-3.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/ffda6792002d9989b46f892fc2d2e83fce7238b452a085ea4eab02877b59950c-pcl-b3-p037-4.jpg" />
 
-<Image align="center" border={false} alt="The Lesothosaurus was asm lightly built dinosaur. It was < 3 ft long and would have con to the thigh of a 6 ft tall per" caption="The Lesothosaurus was asm lightly built dinosaur. It was < 3 ft long and would have con to the thigh of a 6 ft tall per" src="https://files.readme.io/853b75b015cc3171a28ae09d1eeca3cd7796bb736452bf4dbb8f2e06cc849d09-pcl-b3-p037-5.jpg" />
+<Image align="center" border={false} alt="The Lesothosaurus was a small lightly built dinosaur. It was about 3 ft long and would have come up to the thigh of a 6 ft tall person." caption="The Lesothosaurus was a small lightly built dinosaur. It was about 3 ft long and would have come up to the thigh of a 6 ft tall person." src="https://files.readme.io/853b75b015cc3171a28ae09d1eeca3cd7796bb736452bf4dbb8f2e06cc849d09-pcl-b3-p037-5.jpg" />
 
 Jay called me last Wednesday when I was at the office in town. Just wanted to check on me. He wants to run in a 100-mile race from Port Elizabeth to Port Alfred in July. I told him he is crazy. The race has a 24-hour time limit. He’s been racing almost every weekend lately. I guess he’s buying a car and has finally gotten his visa and work permit. Also, I think his friend Willie from Boise is planning to come over here in June or July. Sometimes I miss him a lot and it was nice to hear from him.
 
@@ -187,7 +193,7 @@ I’ve got to get this show on the road. I’d like to leave by eight but with f
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/9e82dc474aa53c62b969b21a2fb7d5b5ebfff5a0953fe86d832cf7ddbc86cddf-pcl-b3-p045-3.jpg" />
 
-<Image align="center" border={false} alt="iin" caption="iin" src="https://files.readme.io/34faf6384c90b9b88554d2bc838ee5d034dd4107c5695c05ae29b4fd30fe2d8f-pcl-b3-p045-4.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/34faf6384c90b9b88554d2bc838ee5d034dd4107c5695c05ae29b4fd30fe2d8f-pcl-b3-p045-4.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/5fd9d14875d16532c8bc10945391384a5e3cb21b3fb82f10ff2698eb8f4f59bd-pcl-b3-p045-5.jpg" />
 

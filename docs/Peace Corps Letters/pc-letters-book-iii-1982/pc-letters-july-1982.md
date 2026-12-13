@@ -85,22 +85,19 @@ After that, I traded away some old jeans, T-shirts, and my baseball cap to a loc
 To be continued, love you, Chip.<br />
 \{Unfortunately, I can not find Chip's letter abut the rest of the trip\}
 
-<Image align="center" border={false} alt="Our long awaited 3 week trip started on July 3rd and we returned to Maseru on July 23rd. Chip and I traveled with Frank Weyer and Rebecca Homans. The 4 of us made a big loop in our rented Toyota Corolla going through South Africa, Botswana, Zambia, Zimbabwe and" caption="Our long awaited 3 week trip started on July 3rd and we returned to Maseru on July 23rd. Chip and I traveled with Frank Weyer and Rebecca Homans. The 4 of us made a big loop in our rented Toyota Corolla going through South Africa, Botswana, Zambia, Zimbabwe and" src="https://files.readme.io/44b1776b8edb6fa0235bba01ebb3e55f5ad3fe8472924bc04951e03b96801ec5-pcl-b3-p124-1.jpg" />
-
 SOUTH AFRICA
 
-Swaziland.<br />
-It was a trip of a lifetime and solidified our relationship.
+Our long awaited 3 week trip started on July 3rd and we returned to Maseru on July 23rd. Chip and I traveled with Frank Weyer and Rebecca Homans. The 4 of us made a big loop in our rented Toyota Corolla going through South Africa, Botswana, Zambia, Zimbabwe and Swaziland. It was a trip of a lifetime and solidified our relationship.
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/9e9da73ff4764db74fc105f0409f7a70ccfc0861679536c8baa949f06e766f59-pcl-b3-p124-2.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/44b1776b8edb6fa0235bba01ebb3e55f5ad3fe8472924bc04951e03b96801ec5-pcl-b3-p124-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/d1c5499e8f48f8761ddeb76ed25d00b150f473c3e3fb5a97d24c6689db639134-pcl-b3-p124-3.jpg" />
+<Image align="center" border={false} alt="Frank ran into the Sun City water fountain and I was shocked but laughing so hard at him." caption="Frank ran into the Sun City water fountain and I was shocked but laughing so hard at him." src="https://files.readme.io/9e9da73ff4764db74fc105f0409f7a70ccfc0861679536c8baa949f06e766f59-pcl-b3-p124-2.jpg" />
 
-Our first campsite and the place where Chip and Frank Frank ran into the Sun City water chased the monkeys. fountain and I was shocked but i
+<Image align="center" border={false} alt="Our first campsite and the place where Chip and Frank chased the monkeys." caption="Our first campsite and the place where Chip and Frank chased the monkeys." src="https://files.readme.io/d1c5499e8f48f8761ddeb76ed25d00b150f473c3e3fb5a97d24c6689db639134-pcl-b3-p124-3.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/a949f2ad442d1041754184e9eb573326e7e861fba4ba213be959d875b75d60cd-pcl-b3-p124-4.jpg" />
 
-<Image align="center" border={false} alt="laughing so hard at him." caption="laughing so hard at him." src="https://files.readme.io/5b2caf7a9aa260a2e24cf6ca872f74350bebd43d090b8720e10540102fc6d253-pcl-b3-p124-5.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/5b2caf7a9aa260a2e24cf6ca872f74350bebd43d090b8720e10540102fc6d253-pcl-b3-p124-5.jpg" />
 
 <Image align="center" border={false} alt="Driving for many miles through deep sand on our way to Maun caused our muffler to fall apart. Chip and Frank are under the car fixing it with a beer can and some clamps." caption="Driving for many miles through deep sand on our way to Maun caused our muffler to fall apart. Chip and Frank are under the car fixing it with a beer can and some clamps." src="https://files.readme.io/c98cb49f2f7d2fd7ded0f6f2ca4daa3be9ac09bbfa7d3c5e52d35043f4a83a53-pcl-b3-p125-1.jpg" />
 
@@ -134,7 +131,11 @@ BOTSWANA
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/f00411d6a520d94b4379730b2d825ff988a0a0a4a97923ffb0b86d3aa79595a7-pcl-b3-p127-5.jpg" />
 
-<Image align="center" border={false} alt="CHOBE NATIONAL PARK “After leaving the swamps, we traveled 600 km of dirt roads to Chobe National Game Reserve also in Botswana. It’s probably one of the most interesting places I’ve ever been. The park is totally unregulated, and there are all kinds of wild animals. The whole time we were in the park (driving our Toyota Corolla through four-wheel-drive sand tracks) we saw only three other vehicles, all Land Rovers.” Chip _—_" caption="CHOBE NATIONAL PARK “After leaving the swamps, we traveled 600 km of dirt roads to Chobe National Game Reserve also in Botswana. It’s probably one of the most interesting places I’ve ever been. The park is totally unregulated, and there are all kinds of wild animals. The whole time we were in the park (driving our Toyota Corolla through four-wheel-drive sand tracks) we saw only three other vehicles, all Land Rovers.” Chip _—_" src="https://files.readme.io/0d7f42df7b125d98e3a7433f8b978b73dcc43447e22fcf1bfd18697d1b43a1c9-pcl-b3-p128-1.jpg" />
+BOTSWANA - CHOBE NATIONAL PARK
+
+"After leaving the swamps, we traveled 600 km of dirt roads to Chobe National Game Reserve also in Botswana. It’s probably one of the most interesting places I’ve ever been. The park is totally unregulated, and there are all kinds of wild animals. The whole time we were in the park (driving our Toyota Corolla through four-wheel-drive sand tracks) we saw only three other vehicles, all Land Rovers." Chip
+
+<Image align="center" border={false} alt="" src="https://files.readme.io/0d7f42df7b125d98e3a7433f8b978b73dcc43447e22fcf1bfd18697d1b43a1c9-pcl-b3-p128-1.jpg" />
 
 <Image align="center" border={false} alt="Roadside wood carving sellers. (Gamble)" caption="Roadside wood carving sellers. (Gamble)" src="https://files.readme.io/6242181afe1d84d44bf65e0e7d04746961eb4c198506503f54c54561f22f0f88-pcl-b3-p128-2.jpg" />
 

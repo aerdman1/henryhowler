@@ -26,7 +26,7 @@ And, the final thing that happened today is that I’m now moved into the hut in
 
 One other PCV (Mike Savino of Berea, Ohio) plans to move into the village but not for a month or so and he won’t be in Thaba Tseka long.
 
-l’ll send some pictures of my hut when I get some film, but for now, you’ll have to settle with a description. It’s a square stone hut with a tin roof (The traditional rondavel is round with a grass roof). The walls and floor are plastered with a mixture of cow dung and mud. Every couple of months the lady I rent from will smear it with fresh dung to fill the cracks.
+I’ll send some pictures of my hut when I get some film, but for now, you’ll have to settle with a description. It’s a square stone hut with a tin roof (The traditional rondavel is round with a grass roof). The walls and floor are plastered with a mixture of cow dung and mud. Every couple of months the lady I rent from will smear it with fresh dung to fill the cracks.
 
 It’s a one-room affair about the size of our dining room. Maybe a bit smaller. Right now, it's furnished with a bed, a dresser, a table, a chair, and a crude buffet I bought from an amateur carpenter. I hope to “requisition” (steal) a padded reading chair from the Project and build a small counter with shelves to store food and to cook on. There’s no running water – since I have no wife and it is women’s work to carry water, the lady I rent from has her daughter bring me water from the spring. They carry it on their heads in 5-gallon jugs. I’m writing by candlelight but I’ll buy some kerosene lamps (cheaper and better light). I cook on a paraffin camp stove. And, I don’t know where I relieve myself – seeing as how I haven’t done that yet but I better start thinking about it!
 

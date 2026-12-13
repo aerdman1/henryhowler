@@ -149,9 +149,9 @@ Hitching was quite an experience. We walked about 2 miles out of town and began 
 
 The Miller’s have been missionaries in Zaire for abut 20 years before coming to Lesotho 3 ½ years ago. Their daughter, Nancy was the PCV I lived with during Volunteer Live-in during training. Nancy has her degree in animal science. It was pure coincidence that she was offered the Lesotho job when she joined PC after college. Rev. and Mrs. Miller live on a beautiful mission compound. Lots of flowers, trees, etc. Both of them are used to being parents to PCV’s and other wandering people. An English volunteer is also here. He works on a farm up near Butha Buthe and is an interesting nice guy.
 
-Christmas Eve we decorated a. little tree, wrapped presents, ate, talked, sang, and read the Christmas story. On Christmas morning there was a stocking for each of us full of candy, fruit, and little toys. Also, I got this writing paper. Then there were presents for everybody. Rich and I gave each of the Millers some sheepskin bags and hats. They gave me a really nice stoneware plate and have them on us at all times.
+Christmas Eve we decorated a. little tree, wrapped presents, ate, talked, sang, and read the Christmas story. On Christmas morning there was a stocking for each of us full of candy, fruit, and little toys. Also, I got this writing paper. Then there were presents for everybody. Rich and I gave each of the Millers some sheepskin bags and hats. They gave me a really nice stoneware plate and
 
-<Image align="center" border={false} alt="This is my Peace Corps ID. We were all issued these and were expected to" caption="This is my Peace Corps ID. We were all issued these and were expected to" src="https://files.readme.io/fd633c0eb44751b9c7696e321117697166a1399c1630209d7ab6353554ddc3d0-pcl-b1-p103-1.jpg" />
+<Image align="center" border={false} alt="This is my Peace Corps ID. We were all issued these and were expected to have them on us at all times." caption="This is my Peace Corps ID. We were all issued these and were expected to have them on us at all times." src="https://files.readme.io/fd633c0eb44751b9c7696e321117697166a1399c1630209d7ab6353554ddc3d0-pcl-b1-p103-1.jpg" />
 
 <Image align="center" border={false} alt="These three girls were my neighbors and hung out with me alot. Here they are helping me carry my sleeping bag and day pack so I must have been going somewhere. The farm is in the trees on the hillside." caption="These three girls were my neighbors and hung out with me alot. Here they are helping me carry my sleeping bag and day pack so I must have been going somewhere. The farm is in the trees on the hillside." src="https://files.readme.io/d4a5f78f7bd531a3f73ce672629a40cfe7d50b26971cf6ae28744a29598bd0b7-pcl-b1-p103-2.jpg" />
 
@@ -291,15 +291,11 @@ Ke rata le sala ka khotso (means I love you and stay with peace). Linda
 
 <Image align="center" border={false} alt="Chip holding up double rainbows (hard to see the left one) in front of the Thaba Tseka volunteer house. (Weyer)" caption="Chip holding up double rainbows (hard to see the left one) in front of the Thaba Tseka volunteer house. (Weyer)" src="https://files.readme.io/3d64d5474fa793eae6120e5bfed37603ca33dfd8096c66feb29a12db11d30d6c-pcl-b1-p114-4.jpg" />
 
-<Image align="center" border={false} alt="A Primus stove like the ones we used for cooking everyday in" caption="A Primus stove like the ones we used for cooking everyday in" src="https://files.readme.io/a42e4972f567009f7c734bf87f2fb8e98d2d1af6bfea3e1b8be49631c0e7f5bb-pcl-b1-p114-3.jpg" />
-
-Lesotho.
+<Image align="center" border={false} alt="A Primus stove like the ones we used for cooking everyday in Lesotho." caption="A Primus stove like the ones we used for cooking everyday in Lesotho." src="https://files.readme.io/a42e4972f567009f7c734bf87f2fb8e98d2d1af6bfea3e1b8be49631c0e7f5bb-pcl-b1-p114-3.jpg" />
 
 <Image align="center" border={false} alt="View of Thaba Tseka Project and village coming from Ha Soai. (Hine)" caption="View of Thaba Tseka Project and village coming from Ha Soai. (Hine)" src="https://files.readme.io/18c94c58e0171b3762963dc5a321e722ac6375b9bf0114e5fab0ffac5c6f6ae4-pcl-b1-p114-5.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/04a45587993623320de88a0ad99c7e9ca695004274d80edb91ee2df7aa793fe4-pcl-b1-p115-1.jpg" />
-
-This map was in our PIECES newsletter, January 1982, to show placements of PCV's. Circled and underlined in red are the names of people from our training group. (Gamble)
+<Image align="center" border={false} alt="This map was in our PIECES newsletter, January 1982, to show placements of PCV's. Circled and underlined in red are the names of people from our training group. (Gamble)" caption="This map was in our PIECES newsletter, January 1982, to show placements of PCV's. Circled and underlined in red are the names of people from our training group. (Gamble)" src="https://files.readme.io/04a45587993623320de88a0ad99c7e9ca695004274d80edb91ee2df7aa793fe4-pcl-b1-p115-1.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/c8f6c8dad04c8c1d1b56628579d10413dc304ac89fe7a66a6447ac0bcc1e51c8-pcl-b1-p118-1.jpg" />
 

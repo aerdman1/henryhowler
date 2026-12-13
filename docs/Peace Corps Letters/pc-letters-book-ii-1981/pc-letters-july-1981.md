@@ -62,11 +62,9 @@ One more thing, some of the stuff in my wallet that was stolen in Durban had my 
 
 OK, I love you, Linda
 
-## Linda Letter, July 17
+**Linda Letter, July 17, Maseru, Lesotho**
 
-*Maseru, Lesotho*
-
-Dear Mom, this is just a quick note as I am sitting in front of the Maseru Seventh-Day Adventist clinic waitingg to make an appointment for my teeth. The Adventist dentist here has sent me several notes that he wants to meet me because, I guess, Uncle Paul wrote and told him I am here. Ill get the details when I meet him.
+Dear Mom, this is just a quick note as I am sitting in front of the Maseru Seventh-Day Adventist clinic waitingg to make an appointment for my teeth. The Adventist dentist here has sent me several notes that he wants to meet me because, I guess, Uncle Paul wrote and told him I am here. I’ll get the details when I meet him.
 
 I just dropped Jay off at the border post to start hitching back home. He was here about 10 days and we did a lot of stuff. I’ll tell you about it later. The farm is doing about the same though. I’m getting a lot of pressure from Mike to “make money”. I’m constantly upset and worried about my debt. Jay kept telling me I am worrying too much. He’s right, I am really trying my best. I agree that many of my projects have been failures but at least I’m trying.
 
@@ -142,9 +140,9 @@ P. S. I also got your letter and pictures last week – thanks.
 
 <Image align="center" border={false} alt="Angora goats in Matsieng. (Hellenkamp)" caption="Angora goats in Matsieng. (Hellenkamp)" src="https://files.readme.io/05a36f4253ab93446ac9531cd7c716e85a452fdb1e49143919ba35a44b877f0b-pcl-b2-p130-2.jpg" />
 
-<Image align="center" border={false} alt="“Lesotho’s wool and mohair industry is steeped in history and tradition. Ever since the 1800s, the nation’s sheep have been producing high- quality wool and its Angora goats have been producing mohair, a finer fabric with an eye-catching shine. Most of these goats and sheep live in small herds managed by rural small-scale farmers, whose activity forms the bedrock of Lesotho’s Sheep and goat shearing at the communal shearing shed in Matsieng. (Hellenkamp)" caption="“Lesotho’s wool and mohair industry is steeped in history and tradition. Ever since the 1800s, the nation’s sheep have been producing high- quality wool and its Angora goats have been producing mohair, a finer fabric with an eye-catching shine. Most of these goats and sheep live in small herds managed by rural small-scale farmers, whose activity forms the bedrock of Lesotho’s Sheep and goat shearing at the communal shearing shed in Matsieng. (Hellenkamp)" src="https://files.readme.io/4f5ca6e398ac28f97d1950e52e4f8de92a3c25844f11887fa8603b31d0dc524e-pcl-b2-p130-3.jpg" />
+<Image align="center" border={false} alt="Sheep and goat shearing at the communal shearing shed in Matsieng. (Hellenkamp)" caption="Sheep and goat shearing at the communal shearing shed in Matsieng. (Hellenkamp)" src="https://files.readme.io/4f5ca6e398ac28f97d1950e52e4f8de92a3c25844f11887fa8603b31d0dc524e-pcl-b2-p130-3.jpg" />
 
-economy." IFAD.org - 15 Sept 2021
+\*“Lesotho’s wool and mohair industry is steeped in history and tradition. Ever since the 1800s, the nation’s sheep have been producing high- quality wool and its Angora goats have been producing mohair, a finer fabric with an eye-catching shine. Most of these goats and sheep live in small herds managed by rural small-scale farmers, whose activity forms the bedrock of Lesotho’s economy.” IFAD.org, 15 Sept 2021\*
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/c32265a85bdd7069b0573ed58f6a7625862b3b69d89bf39120fc7e633d6f2414-pcl-b2-p131-2.jpg" />
 

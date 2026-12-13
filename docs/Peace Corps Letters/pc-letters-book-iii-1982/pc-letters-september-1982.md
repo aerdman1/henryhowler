@@ -30,7 +30,7 @@ We’re staying at the “home” of Isak here in Luxor. It’s very cheap and f
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/11b3e99bf59a6a61ae0953682770833fbe1b46e28aa308a7ae03e8652d2f09b3-pcl-b3-p156-3.jpg" />
 
-<Image align="center" border={false} alt="a" caption="a" src="https://files.readme.io/6fe1e91d9ca7a810ccd809182b4fa3c9587c63e5d0dda2efb7e1daf0d406b25a-pcl-b3-p156-4.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/6fe1e91d9ca7a810ccd809182b4fa3c9587c63e5d0dda2efb7e1daf0d406b25a-pcl-b3-p156-4.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/2a5f67e592596ce6c2cf07174fd50e10cf405ecf639cf0d9ddae32e6d293cbaa-pcl-b3-p156-5.jpg" />
 

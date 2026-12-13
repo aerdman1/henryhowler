@@ -195,14 +195,11 @@ Take care, I love you. I’ll put this tape in the mail tomorrow.
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/439a5b6017865d28b8adb344cb15f8bf80e1e1b5667209cb78a960d7b6fbd6a6-pcl-b2-p080-1.jpg" />
 
-<Image align="center" border={false} alt="Chip's and his counterpart holding a outdoor bookkeeping class for co-op administrators ina remote village." caption="Chip's and his counterpart holding a outdoor bookkeeping class for co-op administrators ina remote village." src="https://files.readme.io/65e8814d9bfc0794100fb6ee757df985f84ba12e351da983cbb1a896d08dd980-pcl-b2-p080-2.jpg" />
+<Image align="center" border={false} alt="Chip's and his counterpart holding a outdoor bookkeeping class for co-op administrators in a remote village." caption="Chip's and his counterpart holding a outdoor bookkeeping class for co-op administrators in a remote village." src="https://files.readme.io/65e8814d9bfc0794100fb6ee757df985f84ba12e351da983cbb1a896d08dd980-pcl-b2-p080-2.jpg" />
 
-<Image align="center" border={false} alt="“This lady is praying. She beats the drum as she prays. When I asked if I could take a picture she rushed into her hut and came out wearing this bishop outfit. The" caption="“This lady is praying. She beats the drum as she prays. When I asked if I could take a picture she rushed into her hut and came out wearing this bishop outfit. The" src="https://files.readme.io/474f74cff976a514506f46c5e8e2341d7749050507247ef616dbb61f282ac89e-pcl-b2-p080-3.jpg" />
+<Image align="center" border={false} alt="“This lady is praying. She beats the drum as she prays. When I asked if I could take a picture she rushed into her hut and came out wearing this bishop outfit. The location is hiking from Ha Soai to Nkokana”. Chip" caption="“This lady is praying. She beats the drum as she prays. When I asked if I could take a picture she rushed into her hut and came out wearing this bishop outfit. The location is hiking from Ha Soai to Nkokana”. Chip" src="https://files.readme.io/474f74cff976a514506f46c5e8e2341d7749050507247ef616dbb61f282ac89e-pcl-b2-p080-3.jpg" />
 
-<Image align="center" border={false} alt="Aself portrait taken at his hut in the village." caption="Aself portrait taken at his hut in the village." src="https://files.readme.io/26e5024cb4e7426606910ffc2a65f2d6fea2c52d93211975975b081b8259ea55-pcl-b2-p080-4.jpg" />
-
-location is hiking from<br />
-Ha Soai to Nkokana". Chip
+<Image align="center" border={false} alt="A self portrait taken at his hut in the village." caption="A self portrait taken at his hut in the village." src="https://files.readme.io/26e5024cb4e7426606910ffc2a65f2d6fea2c52d93211975975b081b8259ea55-pcl-b2-p080-4.jpg" />
 
 ## Chip Letter, April 23, 1981
 
@@ -282,16 +279,13 @@ The king came a month ago and I gave him a grand tour. He seemed pretty pleased 
 
 About 6 weeks ago, I noticed that the day watchman for the boys' dorm, which is right behind my house, had a dog with a very swollen head. It turned out that he had a fight with a cobra, right behind my house, and had gotten bit. Everybody sees them but so far, I haven’t. I tell you, I’ve been stepping through the long grass mighty carefully!
 
-<Image align="center" border={false} alt="Rinkhals cobra. Photo taken 2017 in northern Lesotho. @SaniMountain on Twitter" caption="Rinkhals cobra. Photo taken 2017 in northern Lesotho. @SaniMountain on Twitter" src="https://files.readme.io/210c5e92cc6833de00cde65b92d1779df369025c230f6928d04ab4e1a9960b78-pcl-b2-p086-1.jpg" />
+<Image align="center" border={false} alt="Rinkhals cobra. Photo taken 2017 in northern Lesotho. @SaniMountain on Twitter. Lesotho has around 25 different types of snakes. Three species are highly venomous, while 3 others can inflict a rather painful bite. Six are considered mildly venomous and 13 are considered harmless." caption="Rinkhals cobra. Photo taken 2017 in northern Lesotho. @SaniMountain on Twitter. Lesotho has around 25 different types of snakes. Three species are highly venomous, while 3 others can inflict a rather painful bite. Six are considered mildly venomous and 13 are considered harmless." src="https://files.readme.io/210c5e92cc6833de00cde65b92d1779df369025c230f6928d04ab4e1a9960b78-pcl-b2-p086-1.jpg" />
 
 <Image align="center" border={false} alt="Yet another photo of Joel looking down on Matsieng village from the bluffs. (Hellenkamp)" caption="Yet another photo of Joel looking down on Matsieng village from the bluffs. (Hellenkamp)" src="https://files.readme.io/4c2c032006670a941e86025ca32fe6ab6b133ad84b99fa9a30650cf1d69409f6-pcl-b2-p086-2.jpg" />
 
-<Image align="center" border={false} alt="Lesotho has around 25 different types of snakes. Three species are highly venomous, while 3 others can inflict a rather painful bite. Six are considered mildly venomous and 13 are considered harmless. Preparing a large pot of papa outside. I took this photo in Lesotho in 2013 but it is exactly the way papa was prepared at" caption="Lesotho has around 25 different types of snakes. Three species are highly venomous, while 3 others can inflict a rather painful bite. Six are considered mildly venomous and 13 are considered harmless. Preparing a large pot of papa outside. I took this photo in Lesotho in 2013 but it is exactly the way papa was prepared at" src="https://files.readme.io/54fbe81e69070abe73320dd6a432c84515103bdae1659b612979c2f704e1e199-pcl-b2-p086-3.jpg" />
+<Image align="center" border={false} alt="Preparing a large pot of papa outside. I took this photo in Lesotho in 2013 but it is exactly the way papa was prepared at the school as I described." caption="Preparing a large pot of papa outside. I took this photo in Lesotho in 2013 but it is exactly the way papa was prepared at the school as I described." src="https://files.readme.io/54fbe81e69070abe73320dd6a432c84515103bdae1659b612979c2f704e1e199-pcl-b2-p086-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/9a0573ba27b53d8e18618e78a0810a84fe4eafc167dd085a9401ad31c94bc527-pcl-b2-p086-4.jpg" />
-
-the school as I described.<br />
-Joel and me showing off the high grass near the farm. (Hellenkamp)
+<Image align="center" border={false} alt="Joel and me showing off the high grass near the farm. (Hellenkamp)" caption="Joel and me showing off the high grass near the farm. (Hellenkamp)" src="https://files.readme.io/9a0573ba27b53d8e18618e78a0810a84fe4eafc167dd085a9401ad31c94bc527-pcl-b2-p086-4.jpg" />
 
 I got a good letter from Wayne the other day. It was sure nice to hear from him. I’m also now getting the Nat’! Geographic, thanks, Grandma! I really look forward to those. Plus, they get passed all around to the other information-starved volunteers around here. So, we all thank you!
 

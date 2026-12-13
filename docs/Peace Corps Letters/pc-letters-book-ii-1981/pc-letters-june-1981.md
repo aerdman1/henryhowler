@@ -211,13 +211,15 @@ We also lost about half of the baby chicks we picked up last week but I think th
 
 I have been busy trying to install our new rain catchment tank. I first had to knock out part of a concrete wall, hammer a hole through another concrete wall for the pipe to go through and attempted to tighten up all the fittings with a monkey wrench. Still haven’t finished. The man that sold me the fittings told me I couldn’t do it by myself – I needed a “man about the house”. Maybe he’s right.
 
+Litema (pronounced dee-tem-ah), is a Basotho art form which translates to pattern in Sesotho. Women spread clay mixed with cow dung on their houses then drag their ffingers or use sticks to make designs in the wet clay. They also use paint and small stones to decorate the walls..
+
 <Image align="center" border={false} alt="" src="https://files.readme.io/19549043f1ac51a2c3fabf544c8d9123be490d7de9a77897837f26cf9e604824-pcl-b2-p117-1.jpg" />
 
-<Image align="center" border={false} alt="Litema (pronounced dee-tem-ah), is a Basotho art form which translates to pattern in Sesotho. Women spread clay mixed with cow dung on their houses then drag their ffingers or use sticks to make designs in the wet clay. They also use paint and small stones to decorate the walls.." caption="Litema (pronounced dee-tem-ah), is a Basotho art form which translates to pattern in Sesotho. Women spread clay mixed with cow dung on their houses then drag their ffingers or use sticks to make designs in the wet clay. They also use paint and small stones to decorate the walls.." src="https://files.readme.io/a7064ea8830b72ee52cf9406b9d487d7eed934840a6bf791b4b62a8cf46a740c-pcl-b2-p117-2.jpg" />
+<Image align="center" border={false} alt="Creating litema. You can see she has wet clay in her hands. (Metzler)" caption="Creating litema. You can see she has wet clay in her hands. (Metzler)" src="https://files.readme.io/a7064ea8830b72ee52cf9406b9d487d7eed934840a6bf791b4b62a8cf46a740c-pcl-b2-p117-2.jpg" />
 
-<Image align="center" border={false} alt="Inside Brad's rondavel with litema on on the walls. (Gamble)" caption="Inside Brad's rondavel with litema on on the walls. (Gamble)" src="https://files.readme.io/aaa01bec657db031a5ee2c90eab8cf0f64707827771f5133b7447efd83c31215-pcl-b2-p117-3.jpg" />
+<Image align="center" border={false} alt="Inside Brad's rondavel with litema on the walls. (Gamble)" caption="Inside Brad's rondavel with litema on the walls. (Gamble)" src="https://files.readme.io/aaa01bec657db031a5ee2c90eab8cf0f64707827771f5133b7447efd83c31215-pcl-b2-p117-3.jpg" />
 
-<Image align="center" border={false} alt="Creating litema. You can see she has wet clay in her hands. (Metzler) Britt outside their house in Maseru with beautiful litema around the windows and door.. (Hinnen)" caption="Creating litema. You can see she has wet clay in her hands. (Metzler) Britt outside their house in Maseru with beautiful litema around the windows and door.. (Hinnen)" src="https://files.readme.io/fca90dcff771d61490eb6e04f42a18996c83b7a036f9f8ef9e8de6313027db86-pcl-b2-p117-4.jpg" />
+<Image align="center" border={false} alt="Britt outside their house in Maseru with beautiful litema around the windows and door. (Hinnen)" caption="Britt outside their house in Maseru with beautiful litema around the windows and door. (Hinnen)" src="https://files.readme.io/fca90dcff771d61490eb6e04f42a18996c83b7a036f9f8ef9e8de6313027db86-pcl-b2-p117-4.jpg" />
 
 <Image align="center" border={false} alt="Michael in front of some beautiful litema work. (Metzler)" caption="Michael in front of some beautiful litema work. (Metzler)" src="https://files.readme.io/154702639819b7811e5164c17dc2711c4b04a0a88550a6a537abcae10e05c984-pcl-b2-p117-5.jpg" />
 

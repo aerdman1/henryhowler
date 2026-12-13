@@ -286,7 +286,7 @@ Take care and lots of love, Linda.
 
 *You know, I was thinking that we better check to be sure we can get into Turkey and Egypt with South African visas in our passports. I’ve got a second passport, do you? I’ll go by the Embassy next time I’m down and check it out.*
 
-*lll finish this up and see if I can get it on the plane today. Hope the chickens are doing a little better – maybe if you threaten them with the soup pot it would help.*<br />
+*I’ll finish this up and see if I can get it on the plane today. Hope the chickens are doing a little better – maybe if you threaten them with the soup pot it would help.*<br />
 *Miss you, love, Chip*<br />
 *PS Linda, could you try to remember to bring a spice bottle of nutmeg up with you – thanks!*
 
@@ -512,13 +512,13 @@ I can’t wait to get going. Jamice and I just can’t seem to get along. I find
 
 Joel and Sherry left on holiday today. They are hitching to Jo’burg, where they meet up with Jay Johnson as the three of them are going in Jay’s pickup to Zimbabwe, Mozambique, (if they can get visas), and Swaziland. Jay called me last Thursday when I was in town. He still can’t seem to accept our situation. There were a few tears and he said he was coming over to try and convince me to change my mind. Mom, I just don’t know how to handle this. If I am sensitive and try to help him understand why I don’t want to see him he thinks I’m softening up and if I put things bluntly, he cries and makes me feel terrible. I hope Joel and Sherry will be able to make him understand. You know the more I am around Chip the happier I am about my decision. I feel so lucky to be with Chip. There are none of the doubts and hassles I went through with Jay.
 
-<Image align="center" border={false} alt="Mary Ellen Wilson and Brad Gamble. (Weyer) Patrick Hawe and a friend. (Hawe)" caption="Mary Ellen Wilson and Brad Gamble. (Weyer) Patrick Hawe and a friend. (Hawe)" src="https://files.readme.io/22e8804c18f02bcef1c53419fe3b86d99b623ab1a4d52b29f98acae7e69d3b2d-pcl-b3-p118-1.jpg" />
+<Image align="center" border={false} alt="Mary Ellen Wilson and Brad Gamble. (Weyer)" caption="Mary Ellen Wilson and Brad Gamble. (Weyer)" src="https://files.readme.io/22e8804c18f02bcef1c53419fe3b86d99b623ab1a4d52b29f98acae7e69d3b2d-pcl-b3-p118-1.jpg" />
 
-<Image align="center" border={false} alt="Asst. PC Director Charles Blake and Delton Allen. (Allen) Patricia and Britt Foley Hinnen. (Harter)" caption="Asst. PC Director Charles Blake and Delton Allen. (Allen) Patricia and Britt Foley Hinnen. (Harter)" src="https://files.readme.io/768705c76d5bb27e01878fe7c207b59eb45debd2e73d079e6e9f87215bc5c199-pcl-b3-p118-2.jpg" />
+<Image align="center" border={false} alt="Asst. PC Director Charles Blake and Delton Allen. (Allen)" caption="Asst. PC Director Charles Blake and Delton Allen. (Allen)" src="https://files.readme.io/768705c76d5bb27e01878fe7c207b59eb45debd2e73d079e6e9f87215bc5c199-pcl-b3-p118-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/005e730e647256f6f40e4a7791d690efaa86d22e286f31ba484a27dff9f10afc-pcl-b3-p118-3.jpg" />
+<Image align="center" border={false} alt="Patricia and Britt Foley Hinnen. (Harter)" caption="Patricia and Britt Foley Hinnen. (Harter)" src="https://files.readme.io/005e730e647256f6f40e4a7791d690efaa86d22e286f31ba484a27dff9f10afc-pcl-b3-p118-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/5a8ea442838b48e775f114648cdcabc5c36ce43b8959f1a2027ef069937c7d86-pcl-b3-p118-4.jpg" />
+<Image align="center" border={false} alt="Patrick Hawe and a friend. (Hawe)" caption="Patrick Hawe and a friend. (Hawe)" src="https://files.readme.io/5a8ea442838b48e775f114648cdcabc5c36ce43b8959f1a2027ef069937c7d86-pcl-b3-p118-4.jpg" />
 
 <Image align="center" border={false} alt="PC Acting Director Brent Schaeffer. (Harter)" caption="PC Acting Director Brent Schaeffer. (Harter)" src="https://files.readme.io/fbe334527f5bb12b7f6a96587866a4984dadb5c95710cc82e6890a3e0f2db4c5-pcl-b3-p118-5.jpg" />
 

@@ -34,13 +34,15 @@ Well Mom, thanks again for those tapes. Not much more to write, maybe they’ll 
 
 Much love Mom and a happy Thanksgiving. Lord knows we’ve got plenty to be thankful for! Love you, Chip
 
-<Image align="center" border={false} alt="Carole Kimball at her rondavel in Mafeteng. (Harter) Brad Gamble in Ha Soai (Gamble)" caption="Carole Kimball at her rondavel in Mafeteng. (Harter) Brad Gamble in Ha Soai (Gamble)" src="https://files.readme.io/8a89100ffaa417528d8ac5c23769bf566d69ec0117fec39e5c83ddb6f9ba34f6-pcl-b2-p173-1.jpg" />
+More PC Friends
 
-<Image align="center" border={false} alt="More PC Friends Joy Gutherie. (Eacock) Delton Allen at his place near Mohale's Hoek. (Allen)" caption="More PC Friends Joy Gutherie. (Eacock) Delton Allen at his place near Mohale's Hoek. (Allen)" src="https://files.readme.io/eef0864a1cee1f811217cc5809ad5475f86c8a6e320c55ca96fcd910a385cb6d-pcl-b2-p173-2.jpg" />
+<Image align="center" border={false} alt="Carole Kimball at her rondavel in Mafeteng. (Harter)" caption="Carole Kimball at her rondavel in Mafeteng. (Harter)" src="https://files.readme.io/8a89100ffaa417528d8ac5c23769bf566d69ec0117fec39e5c83ddb6f9ba34f6-pcl-b2-p173-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/5fd4d00b1a5d7fcc1292fe5f131aad1f5ba0b09556f71262e9526317b675392c-pcl-b2-p173-3.jpg" />
+<Image align="center" border={false} alt="Joy Gutherie. (Eacock)" caption="Joy Gutherie. (Eacock)" src="https://files.readme.io/eef0864a1cee1f811217cc5809ad5475f86c8a6e320c55ca96fcd910a385cb6d-pcl-b2-p173-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/1a903e63e198aa8c2c411017a665ba2013c335b582bf3416bbc4d1e0a8597ca0-pcl-b2-p173-4.jpg" />
+<Image align="center" border={false} alt="Brad Gamble in Ha Soai. (Gamble)" caption="Brad Gamble in Ha Soai. (Gamble)" src="https://files.readme.io/5fd4d00b1a5d7fcc1292fe5f131aad1f5ba0b09556f71262e9526317b675392c-pcl-b2-p173-3.jpg" />
+
+<Image align="center" border={false} alt="Delton Allen at his place near Mohale's Hoek. (Allen)" caption="Delton Allen at his place near Mohale's Hoek. (Allen)" src="https://files.readme.io/1a903e63e198aa8c2c411017a665ba2013c335b582bf3416bbc4d1e0a8597ca0-pcl-b2-p173-4.jpg" />
 
 <Image align="center" border={false} alt="Nancy Miller. (From her Facebook)" caption="Nancy Miller. (From her Facebook)" src="https://files.readme.io/cc77daa95e61412465f44f37228c88394145e43d5617d73cfd40d46254753518-pcl-b2-p173-6.jpg" />
 
@@ -197,11 +199,9 @@ Yesterday we had a gruesome job. Some of our free-range laying hens here at the 
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/5ef1d5759287d577d54266f0c3ba74f5f9c5df61393ff1692c8b5e3e0d380080-pcl-b2-p185-3.jpg" />
 
-"Our conference just happened to be held at Outward Bound in the lowlands. There was plenty of time to swim, kayak, rock climb, and just slough off. It was great. I whacked myself in the head with a paddle when I was practicing a roll in a kayak. Cut my head, nothing serious but the Peace Corps nurse just happened to be reading a book on the bank of the lake. She overreacted a bit and shaved a good part of my head to apply a bandage.’ Chip (Hine and Gamble)
+"Our conference just happened to be held at Outward Bound in the lowlands. There was plenty of time to swim, kayak, rock climb, and just slough off. It was great. I whacked myself in the head with a paddle when I was practicing a roll in a kayak. Cut my head, nothing serious but the Peace Corps nurse just happened to be reading a book on the bank of the lake. She overreacted a bit and shaved a good part of my head to apply a bandage.’ Chip (Hine and Gamble) breed. It makes me so sick and mad that I didn’t feel any sympathy at all when we cut off their beaks.
 
 <Image align="center" border={false} alt="Our group shot. Standing: Joel, Rebecca, Sam, Carole, Sherry, Rich, Cherry, Chris, Franceen, Linda, Nate, Brent (PC Director), Mary Ellen. Sitting: Chip (note the bandage on the top of his head:-), Patrick, Mahlakoana (PC staff), Frank, Michael M., Mpone (PC staff), Brad, Michael S. and Delton. (Gill)" caption="Our group shot. Standing: Joel, Rebecca, Sam, Carole, Sherry, Rich, Cherry, Chris, Franceen, Linda, Nate, Brent (PC Director), Mary Ellen. Sitting: Chip (note the bandage on the top of his head:-), Patrick, Mahlakoana (PC staff), Frank, Michael M., Mpone (PC staff), Brad, Michael S. and Delton. (Gill)" src="https://files.readme.io/1e59786dbddbc3fafdaa9384c69f510062428a6629e3b6a307d03ec4e7634a8d-pcl-b2-p185-4.jpg" />
-
-breed. It makes me so sick and mad that I didn’t feel any sympathy at all when we cut off their beaks.
 
 Last night the staff watched the old, old, film Great Expectations. It was really old but in good enough shape to get the story. I really enjoyed it except that I was so tired. Seems I am really worn out at the end of the day and usually go to bed at about 8:30 or nine.
 
