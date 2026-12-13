@@ -59,9 +59,9 @@ I decided to tell you about yesterday because it was so bad and then I realized 
 
 <Image align="center" border={false} alt="Brad's rondavel in Ha Soai, one of Chip's favorite places to visit. (Gamble)" caption="Brad's rondavel in Ha Soai, one of Chip's favorite places to visit. (Gamble)" src="https://files.readme.io/3806bacc59e61fee8c346074e54056af0a06ee87ea5d0b29b0b4bf0011b80db7-pcl-b1-p072-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/385367c9d8c9c06558d3c261f04e44e9b470f7c2a5342eb58f684fac98d557eb-pcl-b1-p072-3.jpg" />
+<Image align="center" border={false} alt="Brad Gamble in his rondavel in Ha Soai. Chip frequently stayed with Brad while working at the co-op in Ha Soai." caption="Brad Gamble in his rondavel in Ha Soai. Chip frequently stayed with Brad while working at the co-op in Ha Soai." src="https://files.readme.io/385367c9d8c9c06558d3c261f04e44e9b470f7c2a5342eb58f684fac98d557eb-pcl-b1-p072-3.jpg" />
 
-<Image align="center" border={false} alt="Brad Gamble in his rondavel in Ha Soai. Chip frequently stayed with Brad while working at the co-op in Ha Soai. Group of kids in aremote village. (Metzler)" caption="Brad Gamble in his rondavel in Ha Soai. Chip frequently stayed with Brad while working at the co-op in Ha Soai. Group of kids in aremote village. (Metzler)" src="https://files.readme.io/91032e292b46b862f99f43d8f997b7c00f81c2de1e5ed0b8ff6b50ef5b9573f7-pcl-b1-p072-4.jpg" />
+<Image align="center" border={false} alt="Group of kids in a remote village. (Metzler)" caption="Group of kids in a remote village. (Metzler)" src="https://files.readme.io/91032e292b46b862f99f43d8f997b7c00f81c2de1e5ed0b8ff6b50ef5b9573f7-pcl-b1-p072-4.jpg" />
 
 Yesterday started when the cow threw up on me while I was milking her because of bad water. Then she knocked over the bucket. Then I found out that the school kids are mad at me because we couldn’t deliver meat to them. About then I realized I had lice all over me – from the cows(?).
 
@@ -126,11 +126,11 @@ It’s a rainy day here. Things are beginning to green up some. I did a little l
 
 Today is election day – wonder who will win. Everyone here thinks I voted for Reagan. As a matter of fact, right now as I write they are threatening to do away with me if Reagan wins. Little do they know that I voted for Carter. Almost voted for Reagan. The thing is, people here think Peace Corps would really suffer under a Reagan administration. Among other reasons, that weighs on a lot of people’s minds. Myself – I think Peace Corps is the most effective form of foreign aid we could give any third-world country.
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/084bb95f323650ebf24907084f6a3eca0530a01bfcbeaab080129b9688afa7db-pcl-b1-p077-1.jpg" />
+<Image align="center" border={false} alt="Fishing on the Malibamat'so River near Thaba Tseka with Danish volunteer Bent Christiansen. (Gamble)" caption="Fishing on the Malibamat'so River near Thaba Tseka with Danish volunteer Bent Christiansen. (Gamble)" src="https://files.readme.io/084bb95f323650ebf24907084f6a3eca0530a01bfcbeaab080129b9688afa7db-pcl-b1-p077-1.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/4cff14fd95de3b52a3e7ef468f5ec1dcfb611cf73a70c15b624e9f2c66d5aed4-pcl-b1-p077-2.jpg" />
 
-<Image align="center" border={false} alt="Fishing on the Malibamat'so River near Thaba Tseka with Danish volunteer Bent Christiansen. (Gamble) A Mosotho man with his fishing gear." caption="Fishing on the Malibamat'so River near Thaba Tseka with Danish volunteer Bent Christiansen. (Gamble) A Mosotho man with his fishing gear." src="https://files.readme.io/aeb005c9775f02802954823a3bf80ea5d9156bf8a90ce414361037d0178ef3cc-pcl-b1-p077-3.jpg" />
+<Image align="center" border={false} alt="A Mosotho man with his fishing gear." caption="A Mosotho man with his fishing gear." src="https://files.readme.io/aeb005c9775f02802954823a3bf80ea5d9156bf8a90ce414361037d0178ef3cc-pcl-b1-p077-3.jpg" />
 
 <Image align="center" border={false} alt="Not sure where this fish was caught but it seems a little small. (Gamble)" caption="Not sure where this fish was caught but it seems a little small. (Gamble)" src="https://files.readme.io/8eb94c0cb539c2555809b8aeb10a8d3f6ae5d63414ed94c409faa5fcef009310-pcl-b1-p077-4.jpg" />
 

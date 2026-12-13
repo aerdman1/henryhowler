@@ -147,24 +147,15 @@ BOTSWANA - CHOBE NATIONAL PARK
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/b5aeec1626c0156fef30bfc49b8a946f0ce6d0a799ee6286df8f55291d7c96d1-pcl-b3-p129-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/d082fb12c8b664e00f103cd4f9b266f1f7a68c27e65893b7446752b6500d5d73-pcl-b3-p129-2.jpg" />
-
-Chip thought he could walk across this mud hole to investigate some large lung fish that were just barely alive. He sank up to his knees and had a very difficult time getting his sandals and his body out of the mud. The rest of us were rolling with laughter!
+<Image align="center" border={false} alt="Chip thought he could walk across this mud hole to investigate some large lung fish that were just barely alive. He sank up to his knees and had a very difficult time getting his sandals and his body out of the mud. The rest of us were rolling with laughter!" caption="Chip thought he could walk across this mud hole to investigate some large lung fish that were just barely alive. He sank up to his knees and had a very difficult time getting his sandals and his body out of the mud. The rest of us were rolling with laughter!" src="https://files.readme.io/d082fb12c8b664e00f103cd4f9b266f1f7a68c27e65893b7446752b6500d5d73-pcl-b3-p129-2.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/c78a19a7cad9ab1efbed0788294d7c368a2b4f8aa1ee5258078cbf6a26650c8a-pcl-b3-p129-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/4393406e8d924c5f43d22961f3a31c784a1012bd666293d9a475807320f69489-pcl-b3-p129-4.jpg" />
-
-The donkey photos were actually from the Okavango area. We just found him wandering around and played with him and took these photos.
+<Image align="center" border={false} alt="The donkey photos were actually from the Okavango area. We just found him wandering around and played with him and took these photos." caption="The donkey photos were actually from the Okavango area. We just found him wandering around and played with him and took these photos." src="https://files.readme.io/4393406e8d924c5f43d22961f3a31c784a1012bd666293d9a475807320f69489-pcl-b3-p129-4.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/d50acdd84b7dfb559c8be447dc1099e2066838927780fd39eae7fb67e2dd2431-pcl-b3-p129-5.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/2e527969edfed0169d932564d051bbd9effb6ac7f2086a214d238db1ea214f0e-pcl-b3-p129-6.jpg" />
-
-Lilac-breasted Roller photo was our<br />
-experiment with using our binoculars as a<br />
-zoom lens. It didn't really work but we<br />
-had fun trying.
+<Image align="center" border={false} alt="Lilac-breasted Roller photo was our experiment with using our binoculars as a zoom lens. It didn't really work but we had fun trying." caption="Lilac-breasted Roller photo was our experiment with using our binoculars as a zoom lens. It didn't really work but we had fun trying." src="https://files.readme.io/2e527969edfed0169d932564d051bbd9effb6ac7f2086a214d238db1ea214f0e-pcl-b3-p129-6.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/899428543d14c4fbaed8e7212aad3a36f82cf1c61b50ba9e5e6a755a8fb17c25-pcl-b3-p130-1.jpg" />
 

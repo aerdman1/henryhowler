@@ -146,10 +146,10 @@ P. S. I also got your letter and pictures last week – thanks.
 
 \*“Lesotho’s wool and mohair industry is steeped in history and tradition. Ever since the 1800s, the nation’s sheep have been producing high- quality wool and its Angora goats have been producing mohair, a finer fabric with an eye-catching shine. Most of these goats and sheep live in small herds managed by rural small-scale farmers, whose activity forms the bedrock of Lesotho’s economy.” IFAD.org, 15 Sept 2021\*
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/c32265a85bdd7069b0573ed58f6a7625862b3b69d89bf39120fc7e633d6f2414-pcl-b2-p131-2.jpg" />
+<Image align="center" border={false} alt="A spinning workshop. (Gamble)" caption="A spinning workshop. (Gamble)" src="https://files.readme.io/c32265a85bdd7069b0573ed58f6a7625862b3b69d89bf39120fc7e633d6f2414-pcl-b2-p131-2.jpg" />
 
 <Image align="center" border={false} alt="The raw mohair is hand spun and dyed and is then woven into tapestries on gigantic looms, all by hand. (Gamble)" caption="The raw mohair is hand spun and dyed and is then woven into tapestries on gigantic looms, all by hand. (Gamble)" src="https://files.readme.io/aaaa776dfb90b1a5d18d7173b76f080683b3cdb91c407571e7c617e7f18b6505-pcl-b2-p131-1.jpg" />
 
-<Image align="center" border={false} alt="A spinning workshop. (Gamble)" caption="A spinning workshop. (Gamble)" src="https://files.readme.io/5e2802da9a211da00278234e11c06055a15085a7042a6d04d2263b991e16e683-pcl-b2-p131-3.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/5e2802da9a211da00278234e11c06055a15085a7042a6d04d2263b991e16e683-pcl-b2-p131-3.jpg" />
 
 <Image align="center" border={false} alt="These two photos are from a 2007 trip that Chip and I took to Lesotho. We visited several workshops and bought a large tapestry." caption="These two photos are from a 2007 trip that Chip and I took to Lesotho. We visited several workshops and bought a large tapestry." src="https://files.readme.io/d1ad891c94ddd2b87de3b5fe945f69cf836514df3a9f0fdc6404e65315f82040-pcl-b2-p131-4.jpg" />

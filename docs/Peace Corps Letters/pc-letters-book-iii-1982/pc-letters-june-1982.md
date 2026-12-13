@@ -104,19 +104,15 @@ metadata:
 
 *This next week promises to be a busy one. Monday – Tuesday I’ll be auditing the co-op at Ha Soai. Wednesday, I’ll be working with the Thaba Tseka Project accounts. Thursday I’ll be going over the books at the co-op in Mantsonyane. Friday morning I’ll drive down to Maseru with Carl for meetings in the afternoon with the project accountants, and Friday evening I plan to visit the chicken project in Matsieng .*
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/abad172f8599cc5fcf6dee2b5dbb0c9af30c309cba81744525c4af1ccdd565f3-pcl-b3-p091-1.jpg" />
+<Image align="center" border={false} alt="Ntate Mosoabi, my right-hand man holding 2 of Seal's pups." caption="Ntate Mosoabi, my right-hand man holding 2 of Seal's pups." src="https://files.readme.io/abad172f8599cc5fcf6dee2b5dbb0c9af30c309cba81744525c4af1ccdd565f3-pcl-b3-p091-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/786215322fae99b4be6a4f9ca99640ace43bfb8563dbe213b27970a6e5ec9025-pcl-b3-p091-3.jpg" />
+<Image align="center" border={false} alt="These ladies are mixing mud that will later be baked into bricks." caption="These ladies are mixing mud that will later be baked into bricks." src="https://files.readme.io/786215322fae99b4be6a4f9ca99640ace43bfb8563dbe213b27970a6e5ec9025-pcl-b3-p091-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/8f202d2d44fcf6218e70800389b79446188d5a71a704c919179667d8a0d4f367-pcl-b3-p091-2.jpg" />
+<Image align="center" border={false} alt="Mme Mamofathla, a wonderful hard worker and friend." caption="Mme Mamofathla, a wonderful hard worker and friend." src="https://files.readme.io/8f202d2d44fcf6218e70800389b79446188d5a71a704c919179667d8a0d4f367-pcl-b3-p091-2.jpg" />
 
-*Ntate Mosoabi, my right-hand Mme Mamofathla, a wonderful These ladies are mixing mud that man holding 2 of Seal's pups. hard worker and friend. will later be baked into bricks.*
+<Image align="center" border={false} alt="Spring plowing with oxen. (Gamble)" caption="Spring plowing with oxen. (Gamble)" src="https://files.readme.io/c220a5dc4eb784483179030c4cc18aa9eb29fedf1448c2ea7f6fbba9988cbb76-pcl-b3-p091-4.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/c220a5dc4eb784483179030c4cc18aa9eb29fedf1448c2ea7f6fbba9988cbb76-pcl-b3-p091-4.jpg" />
-
-<Image align="center" border={false} alt="" src="https://files.readme.io/163e68fab439b55783d1c5f935d93a187dcdc8ba01cf91bcc5d1e7cfc7d1c50d-pcl-b3-p091-5.jpg" />
-
-*Spring plowing with oxen. (Gamble) Women working on road repair for food.*
+<Image align="center" border={false} alt="Women working on road repair for food." caption="Women working on road repair for food." src="https://files.readme.io/163e68fab439b55783d1c5f935d93a187dcdc8ba01cf91bcc5d1e7cfc7d1c50d-pcl-b3-p091-5.jpg" />
 
 <Image align="center" border={false} alt="These women are on aroad crew earning about .50 a day and aration of food aid. It is known locally as “mining papa”." caption="These women are on aroad crew earning about .50 a day and aration of food aid. It is known locally as “mining papa”." src="https://files.readme.io/e98a3aec70a2355bc9d6a53ef3f777e6a9636e397c3c76110e2a4bf1fddadaca-pcl-b3-p091-6.jpg" />
 
@@ -334,13 +330,17 @@ Dear Grandma, I got your letter a couple of weeks ago and it was sure good to he
 
 Things are still running smoothly here and I’ll be sad to leave. The weather has really gotten cold, but we still have plenty of work to do to get things ready for spring. Yesterday, I spent the morning learning how to operate and maintain the big diesel pump we’ll be using on the irrigation project. I like learning that stuff though I don’t know how useful I’ll be as I’ll be leaving about the time the growing season starts. In a lot of ways, I’d like to stay and work on these projects. But I am also eager to get home.
 
-<Image align="center" border={false} alt="Joel & Sherry Hellenkamp were an integral part of our Peace Corps service. I was lucky to live near them and we all worked at Moshoeshoe II High School in Matsieng. We trained together, shared the same coworkers and friends and spent so much time together that the village thought I was Joel's second wife. All of these photos are courtesy the Hellekamps." caption="Joel & Sherry Hellenkamp were an integral part of our Peace Corps service. I was lucky to live near them and we all worked at Moshoeshoe II High School in Matsieng. We trained together, shared the same coworkers and friends and spent so much time together that the village thought I was Joel's second wife. All of these photos are courtesy the Hellekamps." src="https://files.readme.io/535647cdc8d6bac3a46bbc018c73eb256f15cfe1997e536328c2bae3b5be49eb-pcl-b3-p105-1.jpg" />
+Joel & Sherry Hellenkamp were an integral part of our Peace Corps service. I was lucky to live near them and we all worked at Moshoeshoe II High School in Matsieng. We trained together, shared the same coworkers and friends and spent so much time together that the village thought I was Joel's second wife.
 
-<Image align="center" border={false} alt="In recent years, the Hellenkamp's became involved with an organization called The Lesotho Connection which funds projects in Lesotho. Thanks to them, I am also part of that wonderful group. I will be forever grateful for the strong friendship I have with the Hellenkamps." caption="In recent years, the Hellenkamp's became involved with an organization called The Lesotho Connection which funds projects in Lesotho. Thanks to them, I am also part of that wonderful group. I will be forever grateful for the strong friendship I have with the Hellenkamps." src="https://files.readme.io/c783ca6ab80d4ac432fe7a2c23406a86fec0858e411f46051e1e6eb812e82672-pcl-b3-p105-2.jpg" />
+<Image align="center" border={false} alt="All of these photos are courtesy the Hellekamps." caption="All of these photos are courtesy the Hellekamps." src="https://files.readme.io/535647cdc8d6bac3a46bbc018c73eb256f15cfe1997e536328c2bae3b5be49eb-pcl-b3-p105-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/38ea76e04eeb410a8962329f9e4e4847ecb012253b00cda979f930a711c1a38e-pcl-b3-p105-3.jpg" />
+In recent years, the Hellenkamp's became involved with an organization called The Lesotho Connection which funds projects in Lesotho. Thanks to them, I am also part of that wonderful group. I will be forever grateful for the strong friendship I have with the Hellenkamps.
 
-<Image align="center" border={false} alt="Joel & Sherry returned to Matsieng and Moshoeshoe II High School to visit with their adult kids in 2010." caption="Joel & Sherry returned to Matsieng and Moshoeshoe II High School to visit with their adult kids in 2010." src="https://files.readme.io/ae59b4f4a8711d67e1c4307b049ea7358fb33865edf60abf55faeed3858f70c1-pcl-b3-p105-4.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/c783ca6ab80d4ac432fe7a2c23406a86fec0858e411f46051e1e6eb812e82672-pcl-b3-p105-2.jpg" />
+
+<Image align="center" border={false} alt="Joel & Sherry returned to Matsieng and Moshoeshoe II High School to visit with their adult kids in 2010." caption="Joel & Sherry returned to Matsieng and Moshoeshoe II High School to visit with their adult kids in 2010." src="https://files.readme.io/38ea76e04eeb410a8962329f9e4e4847ecb012253b00cda979f930a711c1a38e-pcl-b3-p105-3.jpg" />
+
+<Image align="center" border={false} alt="" src="https://files.readme.io/ae59b4f4a8711d67e1c4307b049ea7358fb33865edf60abf55faeed3858f70c1-pcl-b3-p105-4.jpg" />
 
 My dog Seal had 10 puppies three weeks ago, so I am surrounded right now by these wiggling, whimpering little guys. I’m trying not to get too attached as I'll be giving them away soon, mostly to people I work with as gifts. Unfortunately, dogs don’t have a very easy life around here. Though the people here love to have dogs, they can barely manage to feed their families much less their dogs. But what else can I do? It’s going to be very hard for me to leave<br />
 Seal behind. She’s been my constant companion since coming here even though she is a dingy Bridget-type dog. There is a man in Maseru who wants her and I think he’ll give her a decent home as he has a farm.
@@ -375,9 +375,9 @@ Last weekend I was in Maseru attending a conference for the Peace Corps training
 
 <Image align="center" border={false} alt="Full page invitation in the PC newsletter PIECES from Chip and Frank. Michael Savino, Patricia Foley Hinnen and Frank Weyer decorating Christmas cookies." caption="Full page invitation in the PC newsletter PIECES from Chip and Frank. Michael Savino, Patricia Foley Hinnen and Frank Weyer decorating Christmas cookies." src="https://files.readme.io/67e3c6a2627459cc4e01f735c03614340621e78a3b87c25a50cb2e5179612957-pcl-b3-p108-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/fb04be23aa7fa16176c0ba8b8a2da92ff0e3633a41f9a4c2cceeb69ca82ab513-pcl-b3-p108-2.jpg" />
+<Image align="center" border={false} alt="Christmas decorations and finished cookies. (Weyer)" caption="Christmas decorations and finished cookies. (Weyer)" src="https://files.readme.io/fb04be23aa7fa16176c0ba8b8a2da92ff0e3633a41f9a4c2cceeb69ca82ab513-pcl-b3-p108-2.jpg" />
 
-<Image align="center" border={false} alt="Christmas decorations and finished cookies. (Weyer)" caption="Christmas decorations and finished cookies. (Weyer)" src="https://files.readme.io/8e3c5eb54cb3eb0fbb05e137d217165fb83214700c291728c643cd5af184c218-pcl-b3-p108-3.jpg" />
+<Image align="center" border={false} alt="Michael Savino, Patricia Foley Hinnen and Frank Weyer decorating Christmas cookies." caption="Michael Savino, Patricia Foley Hinnen and Frank Weyer decorating Christmas cookies." src="https://files.readme.io/8e3c5eb54cb3eb0fbb05e137d217165fb83214700c291728c643cd5af184c218-pcl-b3-p108-3.jpg" />
 
 <Image align="center" border={false} alt="Thaba Tseka Christmas in June weekend. Sherry, Joel, Frank, Chip and Carole. (Gamble)" caption="Thaba Tseka Christmas in June weekend. Sherry, Joel, Frank, Chip and Carole. (Gamble)" src="https://files.readme.io/1e645b0b5ff00152a28597157eb50560df1efe77e44fd6bf05d40b2779660042-pcl-b3-p108-4.jpg" />
 

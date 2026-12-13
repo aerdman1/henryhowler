@@ -152,15 +152,15 @@ Take care, I’ll be writing – Love, Chip
 
 <Image align="center" border={false} alt="Our group at Thaba Bosiu (Night Mountain) which is a national historic site. It is a high plateau that the Basotho used in the early 1800's as a hideout in times of war and is where the kings of Lesotho are buried. (Harter)" caption="Our group at Thaba Bosiu (Night Mountain) which is a national historic site. It is a high plateau that the Basotho used in the early 1800's as a hideout in times of war and is where the kings of Lesotho are buried. (Harter)" src="https://files.readme.io/ced31b7d9bf1727212ec919f71e881e2f924a44841487d55715ef1216b2179cd-pcl-b1-p027-5.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/e30579d246f7f5c54e91948ae0a04864cdf87ceb47e0983418c43eee197b51c0-pcl-b1-p028-1.jpg" />
+<Image align="center" border={false} alt="Chip with wild herbs stuck up his nose as demonstrated by Ntate Sam to ward off colds." caption="Chip with wild herbs stuck up his nose as demonstrated by Ntate Sam to ward off colds." src="https://files.readme.io/e30579d246f7f5c54e91948ae0a04864cdf87ceb47e0983418c43eee197b51c0-pcl-b1-p028-1.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/703c7d99cf48cbe176a4f946b635ceaa8b980954b8a191920450aa2b5ee3bb5c-pcl-b1-p028-2.jpg" />
 
-<Image align="center" border={false} alt="Chip with wild herbs stuck up his nose as demonstrated by Ntate Sam to ward off colds." caption="Chip with wild herbs stuck up his nose as demonstrated by Ntate Sam to ward off colds." src="https://files.readme.io/ce352997b7a9c3e426627d15efc010d654b30e52fb572a176992b969e1da02aa-pcl-b1-p028-3.jpg" />
+<Image align="center" border={false} alt="PCV Greg Harrington who Chip stayed with for Volunteer Live-in." caption="PCV Greg Harrington who Chip stayed with for Volunteer Live-in." src="https://files.readme.io/ce352997b7a9c3e426627d15efc010d654b30e52fb572a176992b969e1da02aa-pcl-b1-p028-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/a28988449627cefaddef6572dad729da2189dd31857d449b7c8f660a43057664-pcl-b1-p028-4.jpg" />
+<Image align="center" border={false} alt="Rich, Takane, Delton in a Basotho hat and Patrick at the cave paintings." caption="Rich, Takane, Delton in a Basotho hat and Patrick at the cave paintings." src="https://files.readme.io/a28988449627cefaddef6572dad729da2189dd31857d449b7c8f660a43057664-pcl-b1-p028-4.jpg" />
 
-<Image align="center" border={false} alt="Rich, Takane, Delton in a Basotho hat and Patrick at the cave paintings PCV Greg Harrington who Chip stayed with for Volunteer Live-in. Training group visiting a village. Savino, Franceen, Sherry, Joel, Carole, Delton (wearing Basotho hat), and back of me. (Weyer)" caption="Rich, Takane, Delton in a Basotho hat and Patrick at the cave paintings PCV Greg Harrington who Chip stayed with for Volunteer Live-in. Training group visiting a village. Savino, Franceen, Sherry, Joel, Carole, Delton (wearing Basotho hat), and back of me. (Weyer)" src="https://files.readme.io/f49648da9e922a86e6dc3a2dfd76488dbf427a38690aaacfc45d01542dad4c8e-pcl-b1-p028-5.jpg" />
+<Image align="center" border={false} alt="Training group visiting a village. Savino, Franceen, Sherry, Joel, Carole, Delton (wearing Basotho hat), and back of me. (Weyer)" caption="Training group visiting a village. Savino, Franceen, Sherry, Joel, Carole, Delton (wearing Basotho hat), and back of me. (Weyer)" src="https://files.readme.io/f49648da9e922a86e6dc3a2dfd76488dbf427a38690aaacfc45d01542dad4c8e-pcl-b1-p028-5.jpg" />
 
 ## Chip Letter, August (maybe 24th), 1980
 

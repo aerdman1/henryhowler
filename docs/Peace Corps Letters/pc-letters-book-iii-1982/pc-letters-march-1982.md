@@ -277,9 +277,9 @@ Last Friday night I had 10 Matsieng people come over to play Uno. It was really 
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/dddc10c1a50657de6e74303a069697705c8be1d3820f9f046e118f67ed2e84ba-pcl-b3-p051-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/a67eecfb87d850c3cbd03625fe17d305ee1822efab92f30415151ec37981e585-pcl-b3-p051-1.jpg" />
+<Image align="center" border={false} alt="Matsieng area children. Most little kids have few clothes or shoes. (Hellenkamp)" caption="Matsieng area children. Most little kids have few clothes or shoes. (Hellenkamp)" src="https://files.readme.io/a67eecfb87d850c3cbd03625fe17d305ee1822efab92f30415151ec37981e585-pcl-b3-p051-1.jpg" />
 
-<Image align="center" border={false} alt="Matsieng area children. Most little kids have few clothes or shoes. (Hellenkamp)" caption="Matsieng area children. Most little kids have few clothes or shoes. (Hellenkamp)" src="https://files.readme.io/9cfab42b09a614899860c2d6e79e6232bd85e4b157587790927a62d723bb31a0-pcl-b3-p051-3.jpg" />
+<Image align="center" border={false} alt="" src="https://files.readme.io/9cfab42b09a614899860c2d6e79e6232bd85e4b157587790927a62d723bb31a0-pcl-b3-p051-3.jpg" />
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/ebf8554cd05f3101e0ec489006c1b55bd82455b8c3c08bf64786faa23e1a8fa2-pcl-b3-p051-4.jpg" />
 

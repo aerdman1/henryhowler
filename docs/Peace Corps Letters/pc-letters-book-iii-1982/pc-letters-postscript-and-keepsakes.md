@@ -25,9 +25,9 @@ Khotso, Pula, Nala! \{Peace, Rain, Prosperity!\}
 
 <Image align="center" border={false} alt="At a pre-wedding family football game, Pat Foley- Hinnen got a leg injury that turned out to be a broken bone. Here she is surrounded by Henry's: Gene (Dad), Dan, Polly, Pat, Britt, Jim, Chip, me and Patrick." caption="At a pre-wedding family football game, Pat Foley- Hinnen got a leg injury that turned out to be a broken bone. Here she is surrounded by Henry's: Gene (Dad), Dan, Polly, Pat, Britt, Jim, Chip, me and Patrick." src="https://files.readme.io/33adb78ba0679b2401a9ff1106d28026e71dbd1036742f7f1a3debc098f67700-pcl-b3-p160-1.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/7a4a9d880bdd637b06900567c5796638453323b5802dc2cac9505489d542773b-pcl-b3-p160-2.jpg" />
+<Image align="center" border={false} alt="December 19, 1982 in Twin Falls, Idaho." caption="December 19, 1982 in Twin Falls, Idaho." src="https://files.readme.io/7a4a9d880bdd637b06900567c5796638453323b5802dc2cac9505489d542773b-pcl-b3-p160-2.jpg" />
 
-<Image align="center" border={false} alt="Chip's Wedding Support Team. December 19, 1982 in Twin Falls, Idaho." caption="Chip's Wedding Support Team. December 19, 1982 in Twin Falls, Idaho." src="https://files.readme.io/221d2f41bfd046b8f6b869081cdc14f5456bb948cdeee3e1375d5d119ef508bd-pcl-b3-p160-3.jpg" />
+<Image align="center" border={false} alt="Chip's Wedding Support Team." caption="Chip's Wedding Support Team." src="https://files.readme.io/221d2f41bfd046b8f6b869081cdc14f5456bb948cdeee3e1375d5d119ef508bd-pcl-b3-p160-3.jpg" />
 
 <Image align="center" border={false} alt="I am so grateful for our PC friends at our wedding. What a happy day!" caption="I am so grateful for our PC friends at our wedding. What a happy day!" src="https://files.readme.io/b24822be45be00d4ef1f69bd37f024973468c381351a39bb9262b037bfb4899e-pcl-b3-p160-4.jpg" />
 

@@ -32,9 +32,9 @@ The sky is getting pretty dark and there is lightning in the distance. Looks lik
 
 <Image align="center" border={false} alt="Frank enjoying a lazy day reading in the front yard at Peace Corps house in Thaba Tseka. (Weyer)" caption="Frank enjoying a lazy day reading in the front yard at Peace Corps house in Thaba Tseka. (Weyer)" src="https://files.readme.io/d2ce30817f791ef5f907fd804cc03e0509114c661aa26414fa290fa9863a3f69-pcl-b3-p005-2.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/890248dffff7c64b6cefd8669fc1775fd8ac852e518d2dbde32703f521dac45a-pcl-b3-p005-3.jpg" />
+<Image align="center" border={false} alt="The Senqu or Orange River." caption="The Senqu or Orange River." src="https://files.readme.io/890248dffff7c64b6cefd8669fc1775fd8ac852e518d2dbde32703f521dac45a-pcl-b3-p005-3.jpg" />
 
-<Image align="center" border={false} alt="The Senqu or Orange River. Fellow fisherman on the Malibamat'so River." caption="The Senqu or Orange River. Fellow fisherman on the Malibamat'so River." src="https://files.readme.io/fd73a5278e589d4a479294bf8d6ddb94450c6b310c76e441d26b2242d14927b4-pcl-b3-p005-4.jpg" />
+<Image align="center" border={false} alt="Fellow fisherman on the Malibamat'so River." caption="Fellow fisherman on the Malibamat'so River." src="https://files.readme.io/fd73a5278e589d4a479294bf8d6ddb94450c6b310c76e441d26b2242d14927b4-pcl-b3-p005-4.jpg" />
 
 Work is going well. My Ministry has approved funds for me to put on a week-long bookkeeping course; food, and lodging are all paid for the participants. So, I'll be getting ready for that. I’m newly finished with the audits of the large cooperatives. That is nice to have those out of the way. The Thaba Tseka Project is considering asking me to do an internal audit of the project. That would be a great experience for me since it’s a multi-million-dollar operation – the only thing is I am not fond of auditing.<br />
 Much love, Chip PS Cheryl’s doing great in Texas.

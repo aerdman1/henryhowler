@@ -242,6 +242,6 @@ A belated happy New Year’s to you both. Miss you much, love, Chip
 
 <Image align="center" border={false} alt="" src="https://files.readme.io/8761367bab7340c36e4bbe8da683e3f104bc1556bbfe32207f43a2f524fd77b1-pcl-b2-p206-3.jpg" />
 
-<Image align="center" border={false} alt="" src="https://files.readme.io/49eec5ff0b7b62a985ba8e2b79757901c8c33fda3895ffea4601422a421e436b-pcl-b2-p210-1.jpg" />
+<Image align="center" border={false} alt="Chip moved into this stone house in the village of Thaba Tseka." caption="Chip moved into this stone house in the village of Thaba Tseka." src="https://files.readme.io/49eec5ff0b7b62a985ba8e2b79757901c8c33fda3895ffea4601422a421e436b-pcl-b2-p210-1.jpg" />
 
-<Image align="center" border={false} alt="Chip moved into this stone house in the village of Thaba Tseka." caption="Chip moved into this stone house in the village of Thaba Tseka." src="https://files.readme.io/54b8c33d0a76229d56f3876e5d7ecb34a283d097c20d99bcc2906aae4dd381c1-pcl-b2-p210-3.jpg" />
+<Image align="center" border={false} alt="1981 US Peace Corps Logo" caption="1981 US Peace Corps Logo" src="https://files.readme.io/54b8c33d0a76229d56f3876e5d7ecb34a283d097c20d99bcc2906aae4dd381c1-pcl-b2-p210-3.jpg" />
