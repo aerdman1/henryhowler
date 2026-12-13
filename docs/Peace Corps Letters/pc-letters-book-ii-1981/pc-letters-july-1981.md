@@ -62,7 +62,9 @@ One more thing, some of the stuff in my wallet that was stolen in Durban had my 
 
 OK, I love you, Linda
 
-**Linda Letter, July 17, Maseru, Lesotho**
+## Linda Letter, July 17
+
+*Maseru, Lesotho*
 
 Dear Mom, this is just a quick note as I am sitting in front of the Maseru Seventh-Day Adventist clinic waitingg to make an appointment for my teeth. The Adventist dentist here has sent me several notes that he wants to meet me because, I guess, Uncle Paul wrote and told him I am here. Ill get the details when I meet him.
 
