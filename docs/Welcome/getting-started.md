@@ -26,7 +26,7 @@ In the left side menu bar,
 
 ***
 
-[Chip and Linda Peace Corps Letters - Book Two Edited by Linda Henry](https://family.henryhowler.com/docs/pc-letters-book-i-1980)
+[Chip and Linda Peace Corps Letters - Book Two Edited by Linda Henry](https://family.henryhowler.com/docs/pc-letters-book-ii-1981)
 
 ***
 
