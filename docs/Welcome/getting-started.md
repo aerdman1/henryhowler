@@ -26,6 +26,14 @@ In the left side menu bar,
 
 ***
 
+[Chip and Linda Peace Corps Letters - Book Two Edited by Linda Henry](https://family.henryhowler.com/docs/pc-letters-book-i-1980)
+
+***
+
+[Chip and Linda Peace Corps Letters - Book Three Edited by Linda Henry](https://family.henryhowler.com/docs/pc-letters-book-i-1980)
+
+***
+
 [FLAMING ARROW:   WWII as seen from a B-17  by  Edwin Maurice Braswell](https://family.henryhowler.com/docs/flaming-arrow-wwii-as-seen-from-a-b-17-by-edwin-maurice-braswell)
 
 ***
