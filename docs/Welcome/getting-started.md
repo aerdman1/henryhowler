@@ -20,7 +20,9 @@ In the left side menu bar,
 
 <br />
 
-Chip and Linda Peace Corps Letters - Book One Edited by Linda Henry
+***
+
+[Chip and Linda Peace Corps Letters - Book One Edited by Linda Henry](https://family.henryhowler.com/docs/pc-letters-book-i-1980)
 
 ***
 
